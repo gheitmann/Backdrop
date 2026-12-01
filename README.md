@@ -1,75 +1,123 @@
-# Backdrop
+# MP1 Configuration Studio
 
-Experimental port of cul8er's **Backdrop 1.0.1** skin to **MediaPortal 1.39**.
+A modern Windows interface for the original MediaPortal 1.39 configurator.
 
-Current release: **1.39.0.39**. See the [English release notes](docs/RELEASE-1.39.0.39.md) and
-[validation evidence](docs/VALIDATION.md).
+> **Current stable release:** [1.9.0](https://github.com/gheitmann/MP1-Configuration-Studio/releases/tag/v1.9.0) for MediaPortal 1.39 x64. The build is **unsigned** because no code-signing certificate is configured; verify the published SHA256 and expect a possible SmartScreen warning. German and the Studio-owned English UI are complete via Tools → Language. Native page labels follow the MediaPortal language.
+>
+> **2.0 previews:** [2.0.0-beta.37](https://github.com/gheitmann/MP1-Configuration-Studio/releases/tag/v2.0.0-beta.37) is the new native configuration interface and now the **default** when the application starts without arguments. It reads and writes `MediaPortal.xml` directly, keeps unknown sections and entries, and creates a ZIP backup before saving. Use the sidebar entry **Studio 1.9-Oberfläche** or `--studio` for the 1.9 shell, and `--classic` for the original MediaPortal configurator.
+>
+> `0.1.0-alpha.1` is kept as a historical preview only.
 
-The owner reports no Defender detections in recent versions. The historical
-ALPHA23 report is documented in [the bounded investigation](docs/DEFENDER-ALPHA23-COMPARISON.md);
-this is not a certification of every antivirus product.
+## New native interface (2.0 beta)
 
-## Install
+The 2.0 previews replace the re-themed native pages with a dedicated Studio interface:
 
-Download `Backdrop-Setup-1.39.0.39.exe` from [Releases](https://github.com/gheitmann/Backdrop/releases), close MediaPortal and run the single executable. Back up any existing Backdrop installation first.
+- Core pages for General, Volume, Pictures, Interface, Start menu, Video, Music, Media folders, TV, Radio, TV recordings, Subtitles, Remote, Codecs, BD/DVD, and Plugins.
+- Media-folder editor with add, edit, remove, folder picker, scan toggle, and preservation of pincode/server/login/port and other share fields.
+- Dynamic plugin activation lists and a start-menu editor read directly from the configuration.
+- Editable 100–175% text size, live settings search, sidebar wheel scrolling, dark scrollbars and title bars.
+- Manual ZIP backup, save with automatic pre-save backup, atomic replacement of `MediaPortal.xml`, and keyboard shortcuts (`Ctrl+S`, `Ctrl+W`, `Ctrl+PageUp/PageDown`). The main save also writes every dirty structured file editor.
+- **Update** button in the footer checks the project's GitHub releases and opens the release page when a newer version is available.
+- **Choice catalog:** classic Configuration combo fields are dropdowns in the desktop Studio (also in automatic "More settings" rows) and open MediaPortal selection dialogs in the plugin: skins, languages, fonts, Blu-ray region/codec, DVD aspect/display, subtitle engine, TV deinterlace/episode info, music play/queue/date, audio player/resume/upmix/WASAPI speakers, actor list size, DX9 filtering, start screen, and HID profiles.
+- **Glass and controls:** the new interface can draw a blurred desktop wallpaper behind header, sidebar and footer, uses owner-drawn dropdowns, large interactive check boxes, rounded text frames and slim dark scroll bars, and brings back the 1.9 subsection tabs for long pages. Hover and pressed states are painted on every interactive control.
+- `--section=<id>` opens a page directly, for example `--section=plugins`.
+- XML file editor for `keymap.xml`, `MusicViews.xml`, `VideoViews.xml`, `musicdsp.xml`, other configuration XML files, and any file chosen with **Other file**; each save validates XML, creates a ZIP backup, and replaces atomically.
+- Raw XML page for every section of `MediaPortal.xml`, including plugin sections and unknown values; entries can be added and deleted.
+- Native **Keyboard** editor: contexts, search, key capture, sound, add/delete actions and windows, duplicate detection with conflict resolution, modifier guidance, `keymap.xml` backup.
+- Native **Music views** and **Video views** editors: localized view names, add/delete views and filters, filter field/operator/value, sort, view mode, reorder, and safe SOAP graph saves.
+- Native **Music DSP** editor: music folder, effect-specific Gain/DynAmp/Compressor controls with presets, VST/Winamp discovery, generic effect parameters, and BASS test playback with gain, DynAmp, compressor, and VST plugins (invalid DLLs are skipped).
+- **TV** page shows TV Server, service, and database status, read-only counts and detail lists for channels, groups, recordings, schedules, and cards from the TV Server business layer, plus a 12-hour current/next EPG overview for TV and radio channels, and opens SetupTv or the TV Server folder.
+- **Plugins** page lists plugins with their own configuration window and opens the selected plugin directly through an isolated helper; classic configuration remains the fallback.
+- **System und Laufwerke** page: Autoplay options, CD/DVD speed tables, and system checks with MPTray autostart and Media Center service status.
+- **Virtual drive**: detects Daemon Tools installations, browses for the program, edits extensions and drive number, checks the configured path, and stores everything in the `daemon` section.
+- **Plugin data** page provides forms for Trakt, OnlineVideos, plugin sorting, plugin windows, menu entries, IMDb+, Last.fm, FFDShow, mpSettings, and configurator state.
+- Codec and renderer lists come from MediaPortal's filter helper; the button next to each filter opens its real DirectShow property pages.
+- Plugin configuration windows still open on the classic interface; the Plugins page opens the classic configurator directly.
 
-`Backdrop-Setup-1.39.0.39.exe` combines the skin MPE1 with the buffered installer UI in one executable. Initialization and client-folder discovery run automatically; no companion files or manual PowerShell steps are required. See [installer instructions](docs/INSTALLER-UI.md). The setup uses an isolated installer presentation copy without replacing the installed Extension Installer.
+## MediaPortal plugin (preview)
 
-Use architecture-compatible versions of Fanart Handler, Latest Media Handler, and any other external plugins. This repository does not bundle third-party plugin installers or modified MediaPortal core binaries.
+A companion window plugin is in `plugin/`. It renders the same Studio schema inside MediaPortal, with toggle/combo/integer/text editing, numeric and virtual keyboards, and ZIP backups through MediaPortal's settings cache. Build, install, and uninstall instructions are in [plugin/README.md](plugin/README.md). The uninstall script removes the DLL and skin file and disables the plugin entry after a configuration backup.
 
-## Included changes
+Limits: media-folder and dynamic plugin lists are read-only inside MP and point to the desktop Studio; the plugin needs a restart for some cached settings.
 
-- Rebuilt AnyCPU menu editor with optional plugin adapters.
-- Updated settings pages with Backdrop textures, fonts, and vertical navigation.
-- Original lower TV guide layout, upper-left description and upper-right preview/clock, with current native bindings.
-- Modern radio guide controls styled with Backdrop assets.
-- Consistent standard, analog VU, and LED VU music Now Playing pages.
-- Corrected lower-menu mouse hit areas and submenu wake-up behavior.
-- Enabled the topbar on regular pages and fixed vertical side-menu captions.
-- Anchored dialog titles inside their frames and TV guide group captions at the lower left.
-- Replaced visible `#scroll.wrap` placeholders with a static separator.
-- Removed unused DWHD-specific Now Playing design and classic-home settings.
-- Corrected the previous-track topbar icon, guide time-header artwork, and group-button textures.
-- Restored artist/album information using current MediaPortal properties, including biography/discography and review/track-list toggles.
-- Fixed off-screen playlist focus, game overlay collisions, and movie-grid title overlap.
-- Added locale/theme/topbar auditing to validation and CI.
-- Fixed paused-track Play/Resume and thumbnail/filmstrip focus-zoom edge clipping.
-- Removed inherited guide row-count captions and General settings shortcut/drive-space panels.
-- Added direct hit-tested topbar mouse gestures in the AnyCPU plugin.
-- Shortened artist/album toggle captions to the current target view.
-- Added an optional, separate installer presentation helper for readable buttons and reduced repainting.
-- Added click and drag seeking to the native music Now Playing progress bar.
+Studio adds grouped navigation with icons, search, navigation history, light/dark themes, adjustable text and page scaling (100–175%, default 125%), and a collapsible help column. The original MediaPortal pages, controls and save handlers remain in use.
 
-See [validation and limitations](docs/VALIDATION.md) and [maintenance guidance](docs/MAINTENANCE.md). The existing checklist remains 36/37 passed (97.3%) and one blocked, carried forward from ALPHA9. The separate [V6 feedback review](docs/V6-FEEDBACK-REVIEW.md) records new settings/guide checks and user-confirmed TuneIn operation. New targeted topbar evidence and remaining input limits are documented. See the optional [installer UI helper](docs/INSTALLER-UI.md); the ordinary MPE1 does not change the installed Extension Installer. The original-TVGuide checklist remains 8/9 passed (88.9%), carried forward, with active Live TV preview blocked by missing test tuners. New caption checks pass 3/3; exact scope is recorded in validation. This is **not** an overall compatibility percentage.
+## Roadmap and support
 
-## Repository layout
+- [Roadmap to 1.0](ROADMAP.md)
+- [Release checklist](docs/RELEASE-CHECKLIST.md)
+- [Support matrix and reporting](SUPPORT.md)
+- [Tab design exploration](docs/mockups/README.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
 
-| Path | Contents |
-| --- | --- |
-| `skin/Backdrop/` | Complete installable skin, including images, sounds, and translations |
-| `Source/` | Menu editor source, build script, and current reference binaries |
-| `fonts/` | Fonts carried over from the original installer |
-| `config/` | Default menu editor configuration |
-| `packaging/` | Portable installer template and payload checksums |
-| `tools/` | Validation and installer generation |
+## Code signing policy
 
-Personal `SkinSettings.xml`, caches, databases, local media fixtures, credentials, and machine-specific project settings are excluded. Plugin integration files named `LatestMediaHandler.SkinSettings.xml` and `TVSeries.SkinSettings.xml` are intentional skin definitions.
+Free code signing provided by SignPath.io, certificate by SignPath Foundation.
+
+- Committers and reviewers: [@gheitmann](https://github.com/gheitmann)
+- Approvers: [@gheitmann](https://github.com/gheitmann)
+- Privacy policy: [PRIVACY.md](PRIVACY.md)
+
+The published 1.9.0 build predates the SignPath application and is unsigned. The SignPath application will be submitted after the planned repository move toward the official MediaPortal organization, so that the project is bound to its final URL. A signed 1.9.x re-release will then use the prepared workflow. See [docs/SIGNPATH.md](docs/SIGNPATH.md).
+
+## Install and run
+
+1.9.0 requires Windows 11 23H2 or newer, .NET Framework 4.8, and MediaPortal 1.39 x64. x86 is not shipped.
+
+1. Back up the MediaPortal configuration.
+2. Close MediaPortal and the original configurator.
+3. Download `MP1-Configuration-Studio-1.9.0-Setup.exe` or the portable ZIP from [Releases](https://github.com/gheitmann/MP1-Configuration-Studio/releases/tag/v1.9.0). Verify the SHA256 sidecar.
+4. Run the setup (administrator approval is required) or extract the portable ZIP completely.
+5. Start `MP1ConfigurationStudio.exe`.
+
+The 2.0 setup optionally installs the MediaPortal plugin: it detects the MediaPortal folder from the uninstall registry, copies the plugin DLL into `plugins\Windows`, and copies the skin file into every existing skin. The separate plugin ZIP with `Install-MPPlugin.ps1` remains available for manual install and `-Uninstall`.
+
+The original `Configuration.exe` and native DLLs are not replaced. Run `Configuration.exe` to use the original interface. Uninstall through the setup uninstaller or remove only the additional `MP1ConfigurationStudio*` files. Appearance preferences are stored separately under `%LOCALAPPDATA%\MP1 Configuration Studio\appearance.xml`.
+
+The setup and ZIP are unsigned. Windows SmartScreen or antivirus software may warn; the SHA256 sidecars and the source in this repository allow verification.
+
+## Configuration safety and classic fallback
+
+- The tools menu can create a backup of `MediaPortal.xml` and restore it later. A first-run backup is created automatically.
+- Studio saves a timestamped pre-save backup before the native OK/Apply action and keeps the newest ten. Manual and first-run backups are never pruned automatically; the setting is under Tools → Back up automatically before saving.
+- Closing the Studio window with unsaved changes asks for confirmation before discarding them.
+- Tools → Restart Studio relaunches Studio. A reported display DPI change also offers an automatic restart so the layout is recalculated; Studio checks the system DPI periodically in case Windows does not raise the form event.
+- High Contrast mode uses system colors throughout the custom shell, including hover/selection text, focus, the logo, and scroll thumbs. Support bundles record the system DPI, High Contrast state, and screen count.
+- The shell uses a unified Segoe UI type scale with Segoe UI Semibold headings. Body text is 10 pt, meta text 9 pt, headings 18 pt, and native pages target 9 pt at 100%. Section tabs use thin folder outlines with an accent border on the active tab. Inner native scrollbars are replaced by the outer Studio scroll host, long notes keep their original size, and DataGridView rows use the dark palette.
+- `MP1ConfigurationStudio.exe --classic` or the tools menu starts the original configurator without the Studio shell.
+- Restoring a backup closes Studio, keeps a safety copy of the current file, and restarts the original configurator.
+
+## Navigation
+
+- Ctrl+F: search pages and settings; Enter opens a result.
+- Alt+Left / Alt+Right: navigation history.
+- Ctrl+Plus / Ctrl+Minus: change size.
+- Header controls: standard/expert mode, theme, size and help column.
+- OK and Cancel use MediaPortal's original handlers. Plugins and library/database actions may save immediately or separately.
+
+## Validation and limits
+
+1.9.0 validation: 207/207 fixture checks on x64, 27/27 native smoke checks on isolated MediaPortal 1.39 x64, and a full 175% review of 61/61 pages with 0 value failures and 0 overflow candidates. The page audit also captures screenshots, low-contrast controls, and overlap candidates for all 61 pages. Attach time is about 340 ms. See [final verification](docs/FINAL-1.9.0-VERIFICATION.md) and [release notes](docs/RELEASE-1.9.0.md) for scope and known limitations. The build is unsigned.
 
 ## Build
 
-Build the editor with **Windows PowerShell 5.1**, .NET Framework 4, and an installed MediaPortal 1.39:
+Build with the .NET 8 SDK:
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File Source/build.ps1 -MediaPortalDirectory 'C:\Program Files\Team MediaPortal\MediaPortal'
-python tools/validate.py --refresh
-python tools/validate.py
-python tools/package.py
+powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
-Review the rebuilt DLL and assembly version before refreshing the payload hashes. The refresh records an intentional payload change; it is not a compatibility test. To package the unchanged checked-in reference DLL, skip the editor build and hash refresh.
+The build targets .NET Framework 4.8 through the `Microsoft.NETFramework.ReferenceAssemblies` package, produces an x64 application, and runs the fixture checks from the separate `dist\diagnostics\StudioDiagnostics.exe`. The diagnostics host is not part of the shipped application. Output and the test log are written to `dist/`. Native integration tests require an isolated MediaPortal 1.39 x64 runtime; never point persistence tests at a live user profile.
 
-`python tools/package.py` writes the versioned MPE1 for the current package version (1.39.0.39) to `dist/`. Packaging can also use the checked-in reference DLL. GitHub Actions validates the payload and builds an installer artifact; it does not run the MediaPortal GUI or compile the editor against MediaPortal binaries.
+Create a portable release ZIP:
 
-## Credits
+```powershell
+powershell -ExecutionPolicy Bypass -File .\tools\Package-Studio.ps1 -Version 1.9.0
+```
 
-Original Backdrop skin and editor: **cul8er**. Original project: [Google Code archive](https://code.google.com/archive/p/backdrop/). Modern fallback pages and selected resources originate from MediaPortal's DefaultWideHD skin. Existing attribution and third-party permission files are retained; see [NOTICE.md](NOTICE.md).
+The tag release workflow builds the setup executable with Inno Setup, writes SHA256 sidecars, and publishes a draft GitHub release. Final releases require the signing secrets `SIGNING_PFX_BASE64` and `SIGNING_PFX_PASSWORD`.
+
+Architecture details: [ARCHITEKTUR.md](ARCHITEKTUR.md). Source is licensed under [GNU GPL v3](LICENSE). MediaPortal is a separate project; this repository does not redistribute its runtime, plugins, skins or user configuration.
+
+The application and setup icon is the original MediaPortal icon from MediaPortal 1.39, used to identify the companion configurator. This project remains unofficial and is not affiliated with Team MediaPortal.

@@ -25,6 +25,7 @@
       <width>1920</width>
       <height>1080</height>
       <texture>overlay.transparent23.png</texture>
+	  <colordiffuse>bfffffff</colordiffuse>
       <animation effect="fade" time="400" delay="0">WindowOpen</animation>
     </control>
     <!--MENU **********************************************-->
@@ -51,6 +52,8 @@
       <posX>45</posX>
       <posY>102</posY>
       <width>177</width>
+	  <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
       <label>137</label>
       <textcolor>ffffffff</textcolor>
       <colordiffuse>ffffffff</colordiffuse>
@@ -69,8 +72,6 @@
       <textvalign>middle</textvalign>
       <textYOff>0</textYOff>
       <textXOff>16</textXOff>
-      <textureFocus>hiddenmenu_button_fo.png</textureFocus>
-      <textureNoFocus>hiddenmenu_button_no_fo.png</textureNoFocus>
     </control>
     <control clrtype="Menu">
       <description>Menu Button 1</description>
@@ -79,6 +80,8 @@
       <posX>267</posX>
       <posY>102</posY>
       <width>225</width>
+	  <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
       <label>200025</label>
       <textcolor>ffffffff</textcolor>
       <colordiffuse>ffffffff</colordiffuse>
@@ -97,8 +100,6 @@
       <textvalign>middle</textvalign>
       <textYOff>0</textYOff>
       <textXOff>16</textXOff>
-      <textureFocus>hiddenmenu_button_fo.png</textureFocus>
-      <textureNoFocus>hiddenmenu_button_no_fo.png</textureNoFocus>
     </control>
     <control clrtype="Menu">
       <description>Menu Button 2</description>
@@ -107,6 +108,8 @@
       <posX>537</posX>
       <posY>102</posY>
       <width>417</width>
+	  <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
       <label>2514</label>
       <textcolor>ffffffff</textcolor>
       <colordiffuse>ffffffff</colordiffuse>
@@ -126,16 +129,16 @@
       <textvalign>middle</textvalign>
       <textYOff>0</textYOff>
       <textXOff>16</textXOff>
-      <textureFocus>hiddenmenu_button_fo.png</textureFocus>
-      <textureNoFocus>hiddenmenu_button_no_fo.png</textureNoFocus>
     </control>
     <control clrtype="Menu">
       <description>Menu Button 3</description>
       <type>button</type>
       <id>12</id>
-      <posX>999</posX>
+      <posX>790</posX> 999
       <posY>102</posY>
-      <width>153</width>
+      <width>360</width> 153
+	  <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
       <label>2511</label>
       <textcolor>ffffffff</textcolor>
       <colordiffuse>ffffffff</colordiffuse>
@@ -154,8 +157,6 @@
       <textvalign>middle</textvalign>
       <textYOff>0</textYOff>
       <textXOff>16</textXOff>
-      <textureFocus>hiddenmenu_button_fo.png</textureFocus>
-      <textureNoFocus>hiddenmenu_button_no_fo.png</textureNoFocus>
     </control>
     <control clrtype="Menu">
       <description>Menu Button 4</description>
@@ -164,6 +165,8 @@
       <posX>1197</posX>
       <posY>102</posY>
       <width>177</width>
+	  <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
       <label>2515</label>
       <textcolor>ffffffff</textcolor>
       <colordiffuse>ffffffff</colordiffuse>
@@ -182,15 +185,13 @@
       <textvalign>middle</textvalign>
       <textYOff>0</textYOff>
       <textXOff>16</textXOff>
-      <textureFocus>hiddenmenu_button_fo.png</textureFocus>
-      <textureNoFocus>hiddenmenu_button_no_fo.png</textureNoFocus>
     </control>
     <control>
       <description>Next Button</description>
       <id>0</id>
       <type>image</type>
       <posX>1881</posX>
-      <posY>111</posY>
+      <posY>102</posY>
       <width>39</width>
       <height>42</height>
       <texture>next.arrow.png</texture>
@@ -201,7 +202,7 @@
       <id>0</id>
       <type>image</type>
       <posX>0</posX>
-      <posY>111</posY>
+      <posY>102</posY>
       <width>39</width>
       <height>42</height>
       <texture>previous.arrow.png</texture>

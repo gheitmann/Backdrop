@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version='1.0' encoding='utf-8'?>
 <window>
   <id>501</id>
   <defaultcontrol>50</defaultcontrol>
@@ -134,7 +134,7 @@
       <shadowColor>ff333333</shadowColor>
       <font>font14</font>
       <label>#ArtistInfo.Genres</label>
-      <visible>Control.IsVisible(50)+string.equals(#ArtistInfo.Genres)+!string.equals(#AlbumInfo.Genre)+!string.equals(#genre)</visible>
+      <visible>Control.IsVisible(50)+string.equals(#ArtistInfo.Genres)+!string.equals(#AlbumInfo.Genre)+!string.equals(#Play.Current.Genre)</visible>
       <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
       <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
     </control>
@@ -151,7 +151,7 @@
       <shadowColor>ff333333</shadowColor>
       <font>font14</font>
       <label>#AlbumInfo.Genre</label>
-      <visible>Control.IsVisible(50)+string.equals(#AlbumInfo.Genre)+!string.equals(#genre)</visible>
+      <visible>Control.IsVisible(50)+string.equals(#AlbumInfo.Genre)+!string.equals(#Play.Current.Genre)</visible>
       <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
       <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
     </control>
@@ -167,8 +167,8 @@
       <shadowDistance>1</shadowDistance>
       <shadowColor>ff333333</shadowColor>
       <font>font14</font>
-      <label>#genre</label>
-      <visible>Control.IsVisible(50)+string.equals(#genre)</visible>
+      <label>#Play.Current.Genre</label>
+      <visible>Control.IsVisible(50)+string.equals(#Play.Current.Genre)</visible>
       <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
       <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
     </control>

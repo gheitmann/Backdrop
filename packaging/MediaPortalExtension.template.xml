@@ -16733,7 +16733,8 @@
 <FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/weatherbg_holidays.png</LocalFileName><ZipFileName>Installer{CopyFile}\{0afb9b6e-2d88-5e34-a871-2597c5de1a64}-weatherbg_holidays.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\weatherbg_holidays.png</DestinationFilename></FileItem>
 <FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/weatherbg_left.png</LocalFileName><ZipFileName>Installer{CopyFile}\{94c1b62e-e6bb-5bf3-a24e-30c1adf23bc8}-weatherbg_left.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\weatherbg_left.png</DestinationFilename></FileItem>
 <FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/weatherbg_right.png</LocalFileName><ZipFileName>Installer{CopyFile}\{8ca13d8c-a452-5cc6-8eb5-187c45ebf60e}-weatherbg_right.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\weatherbg_right.png</DestinationFilename></FileItem>
-</Items>
+
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/browsetheweb.xml</LocalFileName><ZipFileName>Installer{CopyFile}\{b587cfb0-703d-5ac0-ba75-eaaba091b5bd}-browsetheweb.xml</ZipFileName><DestinationFilename>%Skin%\Backdrop\browsetheweb.xml</DestinationFilename></FileItem></Items>
         </Files>
       </GroupItem>
     </Items>
@@ -34991,6 +34992,13 @@
         <LocalFileName>skin/Backdrop/Media/weatherbg_right.png</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{8ca13d8c-a452-5cc6-8eb5-187c45ebf60e}-weatherbg_right.png</ZipFileName>
         <DestinationFilename>%Skin%\Backdrop\Media\weatherbg_right.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/browsetheweb.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b587cfb0-703d-5ac0-ba75-eaaba091b5bd}-browsetheweb.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\browsetheweb.xml</DestinationFilename>
       </FileItem>
     </Items>
   </UniqueFileList>

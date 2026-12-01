@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version='1.0' encoding='utf-8'?>
 <window>
   <id>30886</id>
   <defaultcontrol>7612918</defaultcontrol>
@@ -531,7 +531,7 @@
       <id>4</id>
       <posX>520</posX>
       <posY>995</posY>
-      <label>#genre</label>
+      <label>#Play.Current.Genre</label>
       <width>750</width>
       <textcolor>ffffffff</textcolor>
       <disabledcolor>ff808080</disabledcolor>

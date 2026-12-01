@@ -3,29 +3,52 @@
   <controls>
     <control>
       <description>Cinema night startup with vector-derived Backdrop wordmark</description>
-      <type>image</type><id>1</id><texture>splashscreen.png</texture>
+      <type>image</type>
+	  <id>1</id>
+	  <texture>splashscreen.png</texture>
     </control>
     <!-- FullScreenSplashScreen updates these labels; no simulated percentage. -->
     <control>
       <description>Live startup status at bottom right</description>
-      <type>label</type><id>2</id>
-      <posX>1320</posX><posY>950</posY><width>500</width><height>36</height>
-      <fontname>Segoe UI</fontname><fontstyle>Regular</fontstyle>
-      <textsize>12</textsize><textcolor>#e2e4e7</textcolor><align>MiddleRight</align>
+      <type>label</type>
+	  <id>2</id>
+      <posX>1350</posX>
+	  <posY>900</posY>
+	  <width>500</width>
+	  <height>36</height>
+      <fontname>font50BC</fontname> Segoe UI
+	  <fontstyle>Regular</fontstyle>
+      <textsize>26</textsize>
+	  <textcolor>#7fb1e5</textcolor> #e2e4e7
+	  <align>MiddleRight</align>
     </control>
     <control>
       <description>Native version at bottom right</description>
-      <type>label</type><id>3</id>
-      <posX>1320</posX><posY>996</posY><width>500</width><height>22</height>
-      <fontname>Segoe UI</fontname><fontstyle>Regular</fontstyle>
-      <textsize>9</textsize><textcolor>#b9bec6</textcolor><align>MiddleRight</align>
+      <type>label</type>
+	  <id>3</id>
+      <posX>1350</posX>
+	  <posY>946</posY>
+	  <width>500</width>
+	  <height>36</height> 22
+      <fontname>font50BC</fontname> Segoe UI
+	  <fontstyle>Regular</fontstyle>
+      <textsize>22</textsize>
+	  <textcolor>#b9bec6</textcolor>
+	  <align>MiddleRight</align>
     </control>
     <control>
       <description>Native edition at bottom right</description>
-      <type>label</type><id>4</id>
-      <posX>1320</posX><posY>1020</posY><width>500</width><height>20</height>
-      <fontname>Segoe UI</fontname><fontstyle>Regular</fontstyle>
-      <textsize>8</textsize><textcolor>#b9bec6</textcolor><align>MiddleRight</align>
+      <type>label</type>
+	  <id>4</id>
+      <posX>1350</posX>
+	  <posY>980</posY>
+	  <width>500</width>
+	  <height>36</height> 20
+      <fontname>font50BC</fontname> Segoe UI
+	  <fontstyle>Regular</fontstyle>
+      <textsize>22</textsize>
+	  <textcolor>#b9bec6</textcolor>
+	  <align>MiddleRight</align>
     </control>
   </controls>
 </window>

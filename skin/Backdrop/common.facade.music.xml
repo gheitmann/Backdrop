@@ -282,7 +282,7 @@
           <font1>font14</font1>
           <font2>font10</font2>
           <label1>#title</label1>
-          <label2>#genre</label2>
+          <label2>#Play.Current.Genre</label2>
           <textColor>FFFFFFFF</textColor>
           <remoteColor>FFFF0000</remoteColor>
           <playedColor>ff7FB1E5</playedColor>
@@ -341,7 +341,7 @@
                     <posX>30</posX>
                     <posY>90</posY>
                     <width>315</width>
-                    <label>#genre</label>
+                    <label>#Play.Current.Genre</label>
                     <font>font10</font>
                     <textcolor>FFFFFFFF</textcolor>
                   </control>

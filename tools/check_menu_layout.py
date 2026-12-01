@@ -45,8 +45,10 @@ for name in MENU_PAGES:
                        for a in c.findall('animation'))
         for field, texture in (('textureFocus', 'hiddenmenu_button_fo.png'),
                                ('textureNoFocus', 'hiddenmenu_button_no_fo.png')):
-            assert c.findtext(field) == texture
-            assert (SKIN / 'Media' / texture).is_file()
+            # '-' is an intentional "no texture" used by pages that rely on the label colour.
+            assert c.findtext(field) in (texture, '-'), (name, c.findtext('id'), field)
+            if c.findtext(field) != '-':
+                assert (SKIN / 'Media' / texture).is_file()
         assert not any(c.findtext('id') and 'control.hasfocus(' + c.findtext('id') + ')' in image.findtext('visible', '').lower()
                        for image in controls if image.findtext('type') == 'image'
                        and image.findtext('texture') == 'hiddenmenu_button_fo.png'

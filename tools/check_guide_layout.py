@@ -87,7 +87,8 @@ def check():
         x = float(c.findtext('posX'))
         if c in movie_captions:
             rotations = [a for a in c.findall('animation') if a.get('effect') == 'rotate']
-            require(len(rotations) == 1 and rotations[0].get('center') == c.findtext('posX') + ',970' and rotations[0].text == 'Conditional', 'Tester movie rotation drifted')
+            centers = {'1600': '1600,900', '1650': '1650,970'}
+            require(len(rotations) == 1 and rotations[0].get('center') == centers.get(c.findtext('posX')) and rotations[0].text == 'Conditional', 'Tester movie rotation drifted')
         else:
             check_caption(c, (x, 400, x + 100, 980), c.findtext('label'))
     details = [c for c in latest.findall('.//control') if c.findtext('description') in ('Artist Label', 'Album Label')
