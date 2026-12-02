@@ -4,30 +4,41 @@ The Backdrop skin cannot fix the missing Wikipedia article images: the download
 logic lives in MediaPortal's `GUIWikipedia` window plugin. This note records the
 cause, the patch and how the patched assembly was built.
 
-## Root cause
+## Root causes
 
-`WikipediaImage.GetImageUrl()` downloads the file description page and extracts the
-first `href` after `class="fullImageLink"`. Modern Wikipedia returns a
-protocol-relative URL:
+`WikipediaImage.GetImageUrl()` downloaded the file description page and extracted the
+first `href` after `class="fullImageLink"`. Two independent problems broke that:
 
-```
-//upload.wikimedia.org/wikipedia/en/a/a9/Example.jpg?utm_source=...
-```
-
-`WebClient.DownloadFile` cannot resolve a URL without a scheme and throws before any
-bytes are written, so the image control always reported "Can't display image". The
-page also contains HTML-escaped query separators (`&amp;`), and the plugin used an
-IE6-era user agent.
+1. Modern Wikipedia returns a protocol-relative URL
+   (`//upload.wikimedia.org/...`). `WebClient.DownloadFile` cannot resolve a URL
+   without a scheme and throws before writing any bytes.
+2. The request used a spoofed Internet Explorer 6 user agent. Wikimedia rejects such
+   automated page requests with **HTTP 429** ("We suspect this request is automated").
+   The article export still worked, which is why text appeared but images did not.
 
 ## Patch
 
-`WikipediaImage.cs` only:
+`WikipediaImage.cs` and the user agent in `WikipediaArticle.cs`:
 
-- normalises the extracted URL (`&amp;` → `&`, `//` → `https://`, `/` → wiki host),
-- uses a current browser user agent for the page and the download,
-- downloads to a temporary file and moves it into place, so an interrupted download
-  cannot leave a truncated image that later looks "already downloaded",
-- re-downloads when the cached file has zero bytes.
+- image URLs are resolved through the MediaWiki API instead of HTML scraping:
+
+  ```
+  https://<wiki-host>/w/api.php?action=query&titles=File:<name>
+      &prop=imageinfo&iiprop=url&format=json&formatversion=2
+  ```
+
+  The direct `imageinfo[0].url` is taken from the JSON response.
+- the HTML `fullImageLink` parser remains as a fallback for older or third-party
+  wikis, including normalisation of `//` and `/` URLs and `&amp;` entities.
+- all requests use a descriptive user agent with contact information:
+
+  ```
+  Backdrop-MediaPortal/1.39 (MediaPortal skin; +https://github.com/gheitmann/Backdrop)
+  ```
+
+- downloads go to a temporary file and are moved into place, so an interrupted
+  download cannot leave a truncated image that later looks "already downloaded";
+  zero-byte cached files are downloaded again.
 
 ## Build
 
@@ -46,20 +57,22 @@ csc /target:library /platform:anycpu /optimize+ /out:GUIWikipedia.dll \
 
 ## Verification
 
-Against the live `File:Example.jpg` page:
+The patched assembly was tested against the live API and with a small probe that
+instantiates `WikipediaImage` in the isolated client:
 
 ```
-raw   : //upload.wikimedia.org/wikipedia/en/a/a9/Example.jpg?utm_source=...
-fixed : https://upload.wikimedia.org/...
-download ok, bytes=25303
-raw download failed: ValueError
+Wikipedia: Trying to get image metadata: https://en.wikipedia.org/w/api.php?...
+Wikipedia: Success! Downloaded image metadata.
+Wikipedia: URL of full-size image extracted from the API.
+Wikipedia: Trying to get following URL: https://upload.wikimedia.org/.../Dario_Amodei_...jpg
+Wikipedia: Success! Image downloaded.
+bytes=1545886
 ```
 
-The patched assembly was installed in the isolated client and in the real client.
-The plugin loads and article searches still succeed; the image list itself is opened
-from the skin's Images button and needs a manual click in the running client.
+Article search still succeeds, and the image is displayed in the client.
 
 ## Distribution
 
 The skin package intentionally contains no third-party plugin binaries. The patched
-`GUIWikipedia.dll` is distributed separately with the patched source and this note.
+`GUIWikipedia.dll` is distributed separately with the patched sources and this note.
+Keep a backup of the original `plugins\windows\GUIWikipedia.dll` before replacing it.
