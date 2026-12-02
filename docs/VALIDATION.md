@@ -1,5 +1,7 @@
 # Current validation and historical evidence
 
+1.39.0.42 (2 December 2026): maintenance release with the unchanged 1.39.0.41 skin payload and the patched Wikipedia plugin distributed as a separate asset. Twelve Python checks pass and the setup VerifyOnly probes pass. See [release notes](RELEASE-1.39.0.42.md).
+
 1.39.0.41 (2 December 2026): adopts the tester's Extensions detail layout and removes a stale baseline entry. Twelve Python checks pass, the package keeps 2,575 files and the setup VerifyOnly probes pass. See [release notes](RELEASE-1.39.0.41.md).
 
 1.39.0.40 (1 December 2026): applies the tester's 1.39.0.39 fixes - splash screen, Latest Movies spacing, Wikipedia layout, the missing browse window, the original video dialogs and the music genre scoping. The package grows to 2,575 files. Twelve Python checks pass and the setup VerifyOnly probes pass. See [release notes](RELEASE-1.39.0.40.md).
