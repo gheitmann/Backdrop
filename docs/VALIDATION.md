@@ -1,5 +1,7 @@
 # Current validation and historical evidence
 
+1.39.0.41 (2 December 2026): adopts the tester's Extensions detail layout and removes a stale baseline entry. Twelve Python checks pass, the package keeps 2,575 files and the setup VerifyOnly probes pass. See [release notes](RELEASE-1.39.0.41.md).
+
 1.39.0.40 (1 December 2026): applies the tester's 1.39.0.39 fixes - splash screen, Latest Movies spacing, Wikipedia layout, the missing browse window, the original video dialogs and the music genre scoping. The package grows to 2,575 files. Twelve Python checks pass and the setup VerifyOnly probes pass. See [release notes](RELEASE-1.39.0.40.md).
 
 1.39.0.39 (12 November 2026): maintenance release that regenerates the package file index, so all 2,574 files install. Same plugin page content as 1.39.0.38. The package reports 2,574 installable and 2,574 indexed files; setup VerifyOnly passes. Installed and verified on the real client. See [release notes](RELEASE-1.39.0.39.md).
