@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 	<id>2003</id>
 	<defaultcontrol>2</defaultcontrol>
@@ -170,7 +170,7 @@
 		</control>
 		<control>
 			<description>Plot</description>
-			<type>togglebutton</type>
+			<type>checkbutton</type>
 			<id>3</id>
 			<label>207</label>
 			<posX>1670</posX>
@@ -179,8 +179,6 @@
 			<height>35</height>
 			<textureFocus>dropdown_togglebutton_on.png</textureFocus>
 			<textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
-			<AltTextureFocus>dropdown_togglebutton_off.png</AltTextureFocus>
-			<AltTextureNoFocus>dropdown_togglebutton_nof_off.png</AltTextureNoFocus>
 			<font>font14BC</font>
 			<textXOff>0</textXOff>
 			<textYOff>2</textYOff>
@@ -196,7 +194,7 @@
 		</control>
 		<control>
 			<description>Cast</description>
-			<type>togglebutton</type>
+			<type>checkbutton</type>
 			<id>4</id>
 			<label>206</label>
 			<posX>1670</posX>
@@ -205,8 +203,6 @@
 			<height>35</height>
 			<textureFocus>dropdown_togglebutton_on.png</textureFocus>
 			<textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
-			<AltTextureFocus>dropdown_togglebutton_off.png</AltTextureFocus>
-			<AltTextureNoFocus>dropdown_togglebutton_nof_off.png</AltTextureNoFocus>
 			<font>font14BC</font>
 			<textXOff>0</textXOff>
 			<textYOff>2</textYOff>
@@ -245,7 +241,7 @@
 		</control>
 		<control>
 			<description>Watched</description>
-			<type>togglebutton</type>
+			<type>checkbutton</type>
 			<id>6</id>
 			<label>1010</label>
 			<posX>1670</posX>
@@ -254,8 +250,6 @@
 			<height>35</height>
 			<textureFocus>dropdown_togglebutton_on.png</textureFocus>
 			<textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
-			<AltTextureFocus>dropdown_togglebutton_off.png</AltTextureFocus>
-			<AltTextureNoFocus>dropdown_togglebutton_nof_off.png</AltTextureNoFocus>
 			<font>font14BC</font>
 			<textXOff>0</textXOff>
 			<textYOff>2</textYOff>
@@ -550,6 +544,24 @@
 		<import>common.time.xml</import>
 		<import>common.overlays.xml</import>	
 
-	</controls>
+	    <control>
+      <description>Actors/Cast List</description>
+      <type>listcontrol</type>
+      <id>24</id>
+      <posX>200</posX>
+      <posY>936</posY>
+      <width>1420</width>
+      <height>138</height>
+      <font>font14</font>
+      <itemHeight>44</itemHeight>
+      <scrollOffset>2</scrollOffset>
+      <textureFocus>playlist_sub_focus1.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <onleft>2</onleft>
+      <onright>5</onright>
+      <spinCanFocus>no</spinCanFocus>
+      <unfocusedAlpha>200</unfocusedAlpha>
+    </control>
+</controls>
 
 </window>
