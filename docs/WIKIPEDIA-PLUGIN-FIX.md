@@ -50,6 +50,20 @@ first `href` after `class="fullImageLink"`. Two independent problems broke that:
   zero-byte cached files are downloaded again.
 - the log now prints the resolved URL and the local file name.
 
+## Version constraint
+
+The plugin carries `[assembly: CompatibleVersion("Own")]`. With `Own`,
+MediaPortal substitutes the plugin assembly version for both the minimum and the
+designed-for version, then rejects the plugin when `MediaPortal.exe` is older than
+that. MediaPortal 1.39 reports `1.39.0.0`, so the plugin assembly version must stay
+**1.39.0.0**. An intermediate build numbered `1.39.0.1` was therefore rejected at
+startup and vanished from the plugin list; it was withdrawn. The thumbnail fixes
+ship again as revision 2 with assembly version `1.39.0.0`.
+
+If a newer build has already been loaded once, MediaPortal records it in
+`%ProgramData%\Team MediaPortal\MediaPortal\IncompatiblePlugins.xml`. Remove the
+Wikipedia entry (or delete the file) before installing the corrected DLL.
+
 ## Build
 
 The plugin is compiled from the MediaPortal sources
@@ -67,9 +81,9 @@ csc /target:library /platform:anycpu /optimize+ /out:GUIWikipedia.dll \
 
 ## Verification
 
-The 1.39.0.1 probe was run against the live API with the installed MediaPortal
-assemblies. It downloaded a normal raster image and the SVG map from the
-"List of cities in Germany by population" article:
+The revision 2 probe (assembly version 1.39.0.0) was run against the live API with
+the installed MediaPortal assemblies. It downloaded a normal raster image and the
+SVG map from the "List of cities in Germany by population" article:
 
 ```
 Wikipedia: Success! Downloaded image metadata.
