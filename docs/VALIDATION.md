@@ -1,5 +1,7 @@
 # Current validation and historical evidence
 
+1.39.0.43 (4 December 2026): adopts the tester's WorldWeather redesign, switches the clock weather line to WorldWeather properties, removes the stray Latest Movies caption text and replaces the astronomy background with a procedurally generated starfield. The package grows to 2,585 files. Twelve Python checks pass. See [release notes](RELEASE-1.39.0.43.md).
+
 1.39.0.42 (2 December 2026): maintenance release with the unchanged 1.39.0.41 skin payload and the patched Wikipedia plugin distributed as a separate asset. Twelve Python checks pass and the setup VerifyOnly probes pass. See [release notes](RELEASE-1.39.0.42.md).
 
 1.39.0.41 (2 December 2026): adopts the tester's Extensions detail layout and removes a stale baseline entry. Twelve Python checks pass, the package keeps 2,575 files and the setup VerifyOnly probes pass. See [release notes](RELEASE-1.39.0.41.md).

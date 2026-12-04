@@ -16734,7 +16734,18 @@
 <FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/weatherbg_left.png</LocalFileName><ZipFileName>Installer{CopyFile}\{94c1b62e-e6bb-5bf3-a24e-30c1adf23bc8}-weatherbg_left.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\weatherbg_left.png</DestinationFilename></FileItem>
 <FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/weatherbg_right.png</LocalFileName><ZipFileName>Installer{CopyFile}\{8ca13d8c-a452-5cc6-8eb5-187c45ebf60e}-weatherbg_right.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\weatherbg_right.png</DestinationFilename></FileItem>
 
-<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/browsetheweb.xml</LocalFileName><ZipFileName>Installer{CopyFile}\{b587cfb0-703d-5ac0-ba75-eaaba091b5bd}-browsetheweb.xml</ZipFileName><DestinationFilename>%Skin%\Backdrop\browsetheweb.xml</DestinationFilename></FileItem></Items>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/browsetheweb.xml</LocalFileName><ZipFileName>Installer{CopyFile}\{b587cfb0-703d-5ac0-ba75-eaaba091b5bd}-browsetheweb.xml</ZipFileName><DestinationFilename>%Skin%\Backdrop\browsetheweb.xml</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/Holidays_panel.png</LocalFileName><ZipFileName>Installer{CopyFile}\{ba095371-c261-56fe-b3c1-32fe90b6597d}-Holidays_panel.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\Holidays_panel.png</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/Imageframe_StarrySky.png</LocalFileName><ZipFileName>Installer{CopyFile}\{b3a35ebd-25e0-53b5-a50b-848a27647240}-Imageframe_StarrySky.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\Imageframe_StarrySky.png</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/osdprogressback_vertical.png</LocalFileName><ZipFileName>Installer{CopyFile}\{702bee74-0608-5982-9b89-3f4865421116}-osdprogressback_vertical.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\osdprogressback_vertical.png</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/slider_vertical.png</LocalFileName><ZipFileName>Installer{CopyFile}\{e7a23785-b3fb-5655-a850-ef9452623e34}-slider_vertical.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\slider_vertical.png</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/starry_sky.jpg</LocalFileName><ZipFileName>Installer{CopyFile}\{2bfc42af-54a0-5451-99c6-0571939cf164}-starry_sky.jpg</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\starry_sky.jpg</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/weather_horizontal_bar.png</LocalFileName><ZipFileName>Installer{CopyFile}\{53af87b8-93e1-5bdc-8529-475b95ba2a83}-weather_horizontal_bar.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\weather_horizontal_bar.png</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/Weather_Image_bg.png</LocalFileName><ZipFileName>Installer{CopyFile}\{561d9117-e11c-5e48-a5a1-fd1eb7b82c5f}-Weather_Image_bg.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\Weather_Image_bg.png</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/Weather_Image_thumbnail_bg.png</LocalFileName><ZipFileName>Installer{CopyFile}\{1aaf1495-106c-55ca-9c28-c13d6d600f11}-Weather_Image_thumbnail_bg.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\Weather_Image_thumbnail_bg.png</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/Weather_Normal_bg.png</LocalFileName><ZipFileName>Installer{CopyFile}\{5fd66ab9-2df4-52fe-bf79-860b5f4d054c}-Weather_Normal_bg.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\Weather_Normal_bg.png</DestinationFilename></FileItem>
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/worldweatherlite.png</LocalFileName><ZipFileName>Installer{CopyFile}\{b1a5d625-fe32-5cab-8e38-7a67f15e533b}-worldweatherlite.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\worldweatherlite.png</DestinationFilename></FileItem>
+</Items>
         </Files>
       </GroupItem>
     </Items>
@@ -16917,7 +16928,7 @@
     </Items>
   </Dependencies>
   <GeneralInfo>
-    <Name>Backdrop MP 1.39 AnyCPU 1.39.0.42</Name>
+    <Name>Backdrop MP 1.39 AnyCPU 1.39.0.43</Name>
     <Id>7aec8315-531b-49b4-ac24-d6b285d039d0</Id>
     <Author>cul8er; local MP 1.39 AnyCPU adaptation</Author>
     <HomePage>https://github.com/gheitmann/Backdrop</HomePage>
@@ -16928,10 +16939,10 @@
       <Major>1</Major>
       <Minor>39</Minor>
       <Build>0</Build>
-      <Revision>42</Revision>
+      <Revision>43</Revision>
     </Version>
     <ExtensionDescription>Experimental Backdrop 1.0.1 port for MediaPortal 1.39. Includes an AnyCPU menu editor. Tested on x64; full x86 runtime testing remains pending. Requires compatible external Fanart Handler and Latest Media Handler plugins. See README.md and docs/VALIDATION.md.</ExtensionDescription>
-    <VersionDescription>Patched Wikipedia plugin release and final tester fixes.</VersionDescription>
+    <VersionDescription>WorldWeather redesign, weather clock binding and Latest Movies correction.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>
     </OnlineLocation>
@@ -34999,6 +35010,76 @@
         <LocalFileName>skin/Backdrop/browsetheweb.xml</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{b587cfb0-703d-5ac0-ba75-eaaba091b5bd}-browsetheweb.xml</ZipFileName>
         <DestinationFilename>%Skin%\Backdrop\browsetheweb.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/Holidays_panel.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ba095371-c261-56fe-b3c1-32fe90b6597d}-Holidays_panel.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\Holidays_panel.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/Imageframe_StarrySky.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b3a35ebd-25e0-53b5-a50b-848a27647240}-Imageframe_StarrySky.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\Imageframe_StarrySky.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/osdprogressback_vertical.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{702bee74-0608-5982-9b89-3f4865421116}-osdprogressback_vertical.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\osdprogressback_vertical.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/slider_vertical.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e7a23785-b3fb-5655-a850-ef9452623e34}-slider_vertical.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\slider_vertical.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/starry_sky.jpg</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2bfc42af-54a0-5451-99c6-0571939cf164}-starry_sky.jpg</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\starry_sky.jpg</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/weather_horizontal_bar.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{53af87b8-93e1-5bdc-8529-475b95ba2a83}-weather_horizontal_bar.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\weather_horizontal_bar.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/Weather_Image_bg.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{561d9117-e11c-5e48-a5a1-fd1eb7b82c5f}-Weather_Image_bg.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\Weather_Image_bg.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/Weather_Image_thumbnail_bg.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1aaf1495-106c-55ca-9c28-c13d6d600f11}-Weather_Image_thumbnail_bg.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\Weather_Image_thumbnail_bg.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/Weather_Normal_bg.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5fd66ab9-2df4-52fe-bf79-860b5f4d054c}-Weather_Normal_bg.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\Weather_Normal_bg.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/worldweatherlite.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b1a5d625-fe32-5cab-8e38-7a67f15e533b}-worldweatherlite.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\worldweatherlite.png</DestinationFilename>
       </FileItem>
     </Items>
   </UniqueFileList>

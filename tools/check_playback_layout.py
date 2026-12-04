@@ -65,8 +65,9 @@ for name in ('common.facade.recordings.xml', 'common.facade.recordings2.xml'):
     assert not any(a.get('effect') == 'slide' for a in grid.findall('animation'))
 
 weather = next(c for c in controls('common.time.xml') if c.findtext('description') == 'Weather Condition')
-for value in ('temp', 'condition'):
-    assert '!string.equals(#infoservice.weather.today.' + value + ',)' in weather.findtext('visible')
+assert '#WorldWeather.TodayCondition' in weather.findtext('label')
+assert '#WorldWeather.TodayTemperature' in weather.findtext('label')
+assert '!string.equals(#WorldWeather.TodayCondition, )' in weather.findtext('visible')
 
 assert progress_count == 19, progress_count
 preview = next(c for c in controls('common.overlays.xml') if c.findtext('type') == 'videowindow')

@@ -1,32 +1,67 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <allowoverlay>yes</allowoverlay>
   <controls>
     <!-- *** Starry Sky *** -->
-    <control>
+   <control>
       <description>Starry sky image</description>
       <type>image</type>
       <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
-      <width>2100</width> 1920
-      <height>1080</height> 1080
-      <texture>black.png</texture>
+      <width>1920</width> 
+      <height>1080</height> 
+      <texture>starry_sky.jpg</texture>
       <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
     </control>
 	<control>
-      <description>Location label</description>
+      <description>Window Header Shadow</description>
       <type>label</type>
       <id>0</id>
-      <posX>45</posX>
-      <posY>54</posY>
-      <width>1475</width>
-      <label>#(L(8)) | #WorldWeather.TranslationStarrySky/#WorldWeather.TranslationZodiac</label>
-      <font>mp139.Label</font>
+      <posX>69</posX>
+      <posY>3</posY>
+      <width>600</width>
+      <height>75</height>
       <align>left</align>
-      <textcolor>lightgray</textcolor>
-      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+      <font>font22</font>
+      <textcolor>FF333333</textcolor>
+      <label>#(L(8))</label>
+      <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+	  <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
     </control>
+	<control>
+      <description>Window Header </description>
+      <type>label</type>
+      <id>0</id>
+      <posX>68</posX>
+      <posY>2</posY>
+      <width>600</width>
+      <height>75</height>
+      <align>left</align>
+      <font>font22</font>
+      <textcolor>ffcccccc</textcolor>
+      <label>#(L(8))</label>
+      <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+	  <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+    </control>
+	 <control>
+      <description>Location | Satellite</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>75</posX>
+      <posY>68</posY>
+      <label>#WorldWeather.TranslationStarrySky / #WorldWeather.TranslationZodiac</label> 
+      <font>font14</font>
+      <align>left</align>
+      <textcolor>ffcccccc</textcolor>
+      <shadowAngle>10</shadowAngle>
+      <shadowDistance>2</shadowDistance>
+      <shadowColor>ff000000</shadowColor>
+	  <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+    </control>
+	
     <control>
       <description>Starry sky image</description>
       <type>image</type>
@@ -36,43 +71,21 @@
       <width>720</width>
       <height>720</height>
       <texture>#WorldWeather.ImageStarrySky</texture>
-      <!--texture>#WorldWeather.ImageZodiac</texture-->
+	  <shouldCache>true</shouldCache>
       <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
     </control>
 	 <control>
-      <description>black mask</description>
+      <description>StarrySky image frame</description>
       <type>image</type>
       <id>0</id>
-      <posX>1000</posX> 
-      <posY>270</posY> 
-      <width>1000</width> 
-      <height>26</height> 
-      <texture>black.png</texture>
+      <posX>983</posX> 
+      <posY>257</posY>
+      <width>766</width> 
+      <height>750</height>
+      <texture>Imageframe_StarrySky.png</texture>
       <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
     </control>
-	 <control>
-      <description>black mask</description>
-      <type>image</type>
-      <id>0</id>
-      <posX>900</posX> 
-      <posY>950</posY> 
-      <width>1000</width> 1000
-      <height>60</height>  40
-      <texture>black.png</texture>
-      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
-    </control>
-	  <!--control>
-      <description>Labeling compass south</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1440</posX> 
-      <posY>234</posY> 
-      <label>S</label> 
-      <font>font10Bold</font> 
-      <textcolor>crimson</textcolor>
-      <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
-    </control-->
-    <control>
+	<control>
       <description>Zodiac image</description>
       <type>image</type>
       <id>0</id>
@@ -103,7 +116,7 @@
       <width>1000</width>
       <align>right</align>
       <label>#WorldWeather.TodayZodiac</label>
-      <font>mp139.Label</font>
+      <font>font16BC</font>
       <visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
     </control>
   </controls>
