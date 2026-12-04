@@ -24,12 +24,21 @@ first `href` after `class="fullImageLink"`. Two independent problems broke that:
 
   ```
   https://<wiki-host>/w/api.php?action=query&titles=File:<name>
-      &prop=imageinfo&iiprop=url&format=json&formatversion=2
+      &prop=imageinfo&iiprop=url&iiurlwidth=1280&format=json&formatversion=2
   ```
 
-  The direct `imageinfo[0].url` is taken from the JSON response.
+  The rendered `imageinfo[0].thumburl` is preferred, with the direct
+  `imageinfo[0].url` as a fallback. Thumbnails are important because MediaPortal
+  cannot render SVG: without `iiurlwidth` an SVG article image was downloaded as
+  an SVG file and the image control failed. Wikimedia now returns a PNG rendering
+  of the same graphic, at 1280 px wide for the 640x360 control.
 - the HTML `fullImageLink` parser remains as a fallback for older or third-party
   wikis, including normalisation of `//` and `/` URLs and `&amp;` entities.
+- local file names are sanitised before they touch the file system. Article image
+  names can contain `?`, `*`, `:`, `"`, `<`, `>` or `|`; .NET's path helpers throw
+  on those, so the download never produced a file and the plugin showed "Can't
+  display image". Invalid characters are replaced, the stem is limited to 120
+  characters, and non-bitmap extensions become `.png` to match the thumbnail.
 - all requests use a descriptive user agent with contact information:
 
   ```
@@ -39,6 +48,7 @@ first `href` after `class="fullImageLink"`. Two independent problems broke that:
 - downloads go to a temporary file and are moved into place, so an interrupted
   download cannot leave a truncated image that later looks "already downloaded";
   zero-byte cached files are downloaded again.
+- the log now prints the resolved URL and the local file name.
 
 ## Build
 
@@ -57,19 +67,31 @@ csc /target:library /platform:anycpu /optimize+ /out:GUIWikipedia.dll \
 
 ## Verification
 
-The patched assembly was tested against the live API and with a small probe that
-instantiates `WikipediaImage` in the isolated client:
+The 1.39.0.1 probe was run against the live API with the installed MediaPortal
+assemblies. It downloaded a normal raster image and the SVG map from the
+"List of cities in Germany by population" article:
 
 ```
-Wikipedia: Trying to get image metadata: https://en.wikipedia.org/w/api.php?...
 Wikipedia: Success! Downloaded image metadata.
-Wikipedia: URL of full-size image extracted from the API.
-Wikipedia: Trying to get following URL: https://upload.wikimedia.org/.../Dario_Amodei_...jpg
-Wikipedia: Success! Image downloaded.
-bytes=1545886
+Wikipedia: URL of the image extracted from the API.
+Wikipedia: Local image file: Deutschland_politisch_2010.png
+Wikipedia: Success! Image downloaded to Deutschland_politisch_2010.png
+  -> C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\wikipedia\Deutschland_politisch_2010.png
+     exists=True size=177598
+
+Wikipedia: Local image file: Population_density_of_Germany_by_municipality.png
+Wikipedia: Success! Image downloaded to Population_density_of_Germany_by_municipality.png
+  -> ...\thumbs\wikipedia\Population_density_of_Germany_by_municipality.png
+     exists=True size=2011019
 ```
 
-Article search still succeeds, and the image is displayed in the client.
+Both files were then decoded with `System.Drawing.Image.FromFile`: the first is a
+756x998 PNG and the second a 1280x1667 PNG, so MediaPortal receives renderable
+bitmaps where the old code produced an SVG or no file at all. The earlier
+`en.wikipedia.org` sample (Dario Amodei) also still downloads.
+
+Article search still succeeds. The plugin assembly itself is not yet claimed as
+reviewed inside a running MediaPortal session.
 
 ## Distribution
 

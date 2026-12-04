@@ -1,5 +1,7 @@
 # Current validation and historical evidence
 
+4 December 2026 (Wikipedia plugin 1.39.0.1, attached to release 1.39.0.44): the image path now requests MediaWiki thumbnails (iiurlwidth=1280), because an SVG article image cannot be rendered by MediaPortal, and sanitises local file names that contain characters such as ? or *. A live probe with the installed MediaPortal assemblies downloaded a 756x998 PNG and a 1280x1667 PNG rendering of an SVG map into 	humbs\wikipedia; both decode with System.Drawing.Image.FromFile. The DLL was not installed in the real client (copy needs elevation) and is not claimed as reviewed inside a running MediaPortal session. See [WIKIPEDIA-PLUGIN-FIX.md](WIKIPEDIA-PLUGIN-FIX.md).
+
 1.39.0.44 (4 December 2026): converts the video dialog toggle buttons to checkbuttons (MP 1.39 has no togglebutton) and restores the actor and actor-movie lists. Twelve Python checks pass; the dialog layout needs a visual check. See [release notes](RELEASE-1.39.0.44.md).
 
 1.39.0.43 (4 December 2026): adopts the tester's WorldWeather redesign, switches the clock weather line to WorldWeather properties, removes the stray Latest Movies caption text and replaces the astronomy background with a procedurally generated starfield. The package grows to 2,585 files. Twelve Python checks pass. See [release notes](RELEASE-1.39.0.43.md).
