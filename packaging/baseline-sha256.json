@@ -1,7 +1,7 @@
 {
-  "Source/BackdropMenuEditor.dll": "0ec353c95cf491dcb51234ed44416b739e8e214bf1ca5421f88a571ae9cf7d6d",
-  "Source/BackdropMenuEditor.exe": "2e0deac1ef385c3f086639af37eae0d3a9c7b4d2e08abc7e5d1fb26a8501f3d5",
-  "Source/DayNight.Backgrounds.dll": "11f46f4ccb97b6ac439dce5e52365f7ede10fff67b4b925a4cf05ee0ae1703f0",
+  "Source/BackdropMenuEditor.dll": "aa6462f83fd779e7acfa533d32940810a845b35c30d9b62189f728dec9fe0206",
+  "Source/BackdropMenuEditor.exe": "feb5bf7c887ec47853cdf3cc90382065767763e50802468cb147edb23344c341",
+  "Source/DayNight.Backgrounds.dll": "c39e50e5080722109cbd824ba630744b3287d8428973f9e0c5bd7958dfc877b4",
   "Source/DayNight/LICENSE": "b08fda8fbbc3dc5b8d5e3545a9dd825ff85fcba1679e67e53e774b768824ac62",
   "config/BackdropMenuEditor.xml": "59eeb018bff419448506cb8968056c9bcf16228107be14102185b9fcb16c945c",
   "fonts/2Level Body Caps.ttf": "176813cc736e0020a26354b45da30c235ae9f304d6f5a87c80918c1896290388",
