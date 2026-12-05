@@ -26,6 +26,22 @@
 Download the single Backdrop-Setup-1.39.0.46.exe and close MediaPortal before installation.
 Install `GUIWikipedia-patched-1.39.0.0-r4.zip` together with this skin revision.
 
+## Additional plugin asset
+
+`APODPlugin-1.0.6.0-AnyCPU.zip` is attached to this release. NASA replaced the
+old APOD page with a dynamic site, so the plugin now reads
+`https://science.nasa.gov/feed/apod-basic/` instead of scraping HTML. The
+downloader fetched the current entry (title, explanation and a 1619x992 image),
+and the AnyCPU DLL loaded in the x64 test client as version 1.0.6.0. The zip
+contains the DLL, patched GPLv3 sources, the original skins and a Backdrop
+`APODPlugin.xml`. See [APOD-PLUGIN-FIX.md](APOD-PLUGIN-FIX.md).
+
+Bing Image v1.5.0 could not be rebuilt: five of its six assemblies are x86 and
+obfuscated/protected, and a flag-only AnyCPU conversion fails in the module
+initializer with `OverflowException`. The analysis is recorded in
+[BINGIMAGE-ANYCPU.md](BINGIMAGE-ANYCPU.md); a source or unprotected build is
+needed.
+
 Verified: 12 Python checks pass, the package reports 2,585 installable and indexed
 files, and the setup VerifyOnly probes pass. The dialog layouts still need a visual
 check in the running client. Review/Awards/MPAA tabs and the spin-control position
