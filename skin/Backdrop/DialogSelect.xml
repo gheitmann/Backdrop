@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version='1.0' encoding='utf-8'?>
 <window>
   <id>2000</id>
   <defaultcontrol>3</defaultcontrol>
@@ -60,6 +60,7 @@
       <PinIconYOff>3340</PinIconYOff>
       <font2>font14BC</font2>
       <font>font14BC</font>
+      <itemHeight>62</itemHeight>
       <textureFocus>list_background_focus_transp.png</textureFocus>
       <textureNoFocus>-</textureNoFocus>
       <onleft>3</onleft>

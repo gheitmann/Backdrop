@@ -19,14 +19,20 @@
       <description>progress control</description>
       <type>progress</type>
       <id>20</id>
-      <posX>585</posX>
+      <posX>608</posX>
       <posY>540</posY>
-      <width>735</width>
+      <width>708</width>
       <height>21</height>
+      <label>#percentage</label>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
       <texturebg>-</texturebg>
-      <lefttexture>osdprogressleft.png</lefttexture>
-      <midtexture>osdprogressmid.png</midtexture>
-      <righttexture>osdprogressright.png</righttexture>
+      <onlymidtexture>yes</onlymidtexture>
+      <midwidth>708</midwidth>
+      <midheight>21</midheight>
+      <midoffsetX>0</midoffsetX>
+      <midoffsetY>0</midoffsetY>
+      <midtexture>osdprogress.png</midtexture>
     </control>
     <control>
       <description>OK button</description>

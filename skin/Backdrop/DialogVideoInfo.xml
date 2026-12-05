@@ -179,6 +179,13 @@
 			<height>35</height>
 			<textureFocus>dropdown_togglebutton_on.png</textureFocus>
 			<textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
+			<textureCheckmark>check-box.png</textureCheckmark>
+			<textureCheckmarkNoFocus>-</textureCheckmarkNoFocus>
+			<markWidth>26</markWidth>
+			<markHeight>26</markHeight>
+			<markalign>right</markalign>
+			<markvalign>middle</markvalign>
+			<markXOff>8</markXOff>
 			<font>font14BC</font>
 			<textXOff>0</textXOff>
 			<textYOff>2</textYOff>
@@ -203,6 +210,13 @@
 			<height>35</height>
 			<textureFocus>dropdown_togglebutton_on.png</textureFocus>
 			<textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
+			<textureCheckmark>check-box.png</textureCheckmark>
+			<textureCheckmarkNoFocus>-</textureCheckmarkNoFocus>
+			<markWidth>26</markWidth>
+			<markHeight>26</markHeight>
+			<markalign>right</markalign>
+			<markvalign>middle</markvalign>
+			<markXOff>8</markXOff>
 			<font>font14BC</font>
 			<textXOff>0</textXOff>
 			<textYOff>2</textYOff>
@@ -250,6 +264,13 @@
 			<height>35</height>
 			<textureFocus>dropdown_togglebutton_on.png</textureFocus>
 			<textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
+			<textureCheckmark>check-box.png</textureCheckmark>
+			<textureCheckmarkNoFocus>-</textureCheckmarkNoFocus>
+			<markWidth>26</markWidth>
+			<markHeight>26</markHeight>
+			<markalign>right</markalign>
+			<markvalign>middle</markvalign>
+			<markXOff>8</markXOff>
 			<font>font14BC</font>
 			<textXOff>0</textXOff>
 			<textYOff>2</textYOff>
@@ -553,12 +574,16 @@
       <width>1420</width>
       <height>138</height>
       <font>font14</font>
+      <itemWidth>44</itemWidth>
       <itemHeight>44</itemHeight>
+      <textXOff>52</textXOff>
+      <textvisible2>no</textvisible2>
+      <textvisible3>no</textvisible3>
       <scrollOffset>2</scrollOffset>
       <textureFocus>playlist_sub_focus1.png</textureFocus>
       <textureNoFocus>-</textureNoFocus>
       <onleft>2</onleft>
-      <onright>5</onright>
+      <onright>2</onright>
       <spinCanFocus>no</spinCanFocus>
       <unfocusedAlpha>200</unfocusedAlpha>
     </control>

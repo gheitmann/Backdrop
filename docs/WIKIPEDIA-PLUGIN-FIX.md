@@ -49,6 +49,9 @@ first `href` after `class="fullImageLink"`. Two independent problems broke that:
   download cannot leave a truncated image that later looks "already downloaded";
   zero-byte cached files are downloaded again.
 - the log now prints the resolved URL and the local file name.
+- image captions are cleaned before they reach the image menu: nested wiki links
+  (`[[Rathaus Pankow]]`), templates, HTML tags and quote markup are removed, and
+  partially cut links from the article parser are stripped as well.
 
 ## Version constraint
 
@@ -81,7 +84,7 @@ csc /target:library /platform:anycpu /optimize+ /out:GUIWikipedia.dll \
 
 ## Verification
 
-The revision 2 probe (assembly version 1.39.0.0) was run against the live API with
+The revision 3 probe (assembly version 1.39.0.0) was run against the live API with
 the installed MediaPortal assemblies. It downloaded a normal raster image and the
 SVG map from the "List of cities in Germany by population" article:
 
@@ -103,6 +106,12 @@ Both files were then decoded with `System.Drawing.Image.FromFile`: the first is 
 756x998 PNG and the second a 1280x1667 PNG, so MediaPortal receives renderable
 bitmaps where the old code produced an SVG or no file at all. The earlier
 `en.wikipedia.org` sample (Dario Amodei) also still downloads.
+
+Caption cleanup was checked against the live German "Berlin" article. Entries such
+as `Das [[Rathaus Pankow`, `[[Gärten der Welt` and
+`Churfürstliche Residenzstadt ... [[Matthäus Merian` came back as
+`Das Rathaus Pankow`, `Gärten der Welt` and
+`Churfürstliche Residenzstadt ... Matthäus Merian`.
 
 Article search still succeeds. The plugin assembly itself is not yet claimed as
 reviewed inside a running MediaPortal session.
