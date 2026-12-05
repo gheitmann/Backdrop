@@ -28,11 +28,11 @@ Install `GUIWikipedia-patched-1.39.0.0-r4.zip` together with this skin revision.
 
 ## Additional plugin asset
 
-`APODPlugin-1.0.6.0-AnyCPU.zip` is attached to this release. NASA replaced the
+`APODPlugin-1.0.7.0-AnyCPU.zip` is attached to this release. NASA replaced the
 old APOD page with a dynamic site, so the plugin now reads
 `https://science.nasa.gov/feed/apod-basic/` instead of scraping HTML. The
 downloader fetched the current entry (title, explanation and a 1619x992 image),
-and the AnyCPU DLL loaded in the x64 test client as version 1.0.6.0. The zip
+and the AnyCPU DLL loaded in the x64 test client as version 1.0.7.0. The zip
 contains the DLL, patched GPLv3 sources, the original skins and a Backdrop
 `APODPlugin.xml`. See [APOD-PLUGIN-FIX.md](APOD-PLUGIN-FIX.md).
 

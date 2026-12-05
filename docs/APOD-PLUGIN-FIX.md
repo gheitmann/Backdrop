@@ -26,7 +26,7 @@ entities and downloads `apod:hdurl`. The RSS items are already ordered
 newest-first, so the left/right navigation keeps working: index 0 is today,
 index 1 yesterday, and so on. No date arithmetic or page scraping is needed.
 
-The plugin assembly version is 1.0.6.0. `AssemblyInfo.cs` keeps
+The plugin assembly version is 1.0.7.0. `AssemblyInfo.cs` keeps
 `CompatibleVersion("1.4.0.0")`, so it still loads on MediaPortal 1.39.
 
 ## Verification
@@ -35,12 +35,12 @@ The plugin assembly version is 1.0.6.0. `AssemblyInfo.cs` keeps
   entry: title `MESSENGER's First Day`, the explanation text and a 1619x992
   image.
 - The AnyCPU `APODPlugin.dll` was copied into the isolated x64 client. The
-  plugin log entry is `file version: 1.0.6.0` with no load error.
+  plugin log entry is `file version: 1.0.7.0` with no load error.
 - The window was not opened interactively; the visual APOD layout still needs a
   check.
 
 ## Distribution
 
-`APODPlugin-1.0.6.0-AnyCPU.zip` contains the AnyCPU DLL, the patched sources,
+`APODPlugin-1.0.7.0-AnyCPU.zip` contains the AnyCPU DLL, the patched sources,
 the GPLv3 licence, the original skins and a Backdrop `APODPlugin.xml`.
 The skin package does not include the plugin binary.
