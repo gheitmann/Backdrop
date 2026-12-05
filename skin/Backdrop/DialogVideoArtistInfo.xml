@@ -77,8 +77,13 @@
 				<textYOff>8</textYOff>			
 				<textureFocus>togglebutton_on.png</textureFocus>
 				<textureNoFocus>togglebutton_on.png</textureNoFocus>	
-				<textureCheckmark>-</textureCheckmark>
-				<textureCheckmarkNoFocus>-</textureCheckmarkNoFocus>
+				<textureCheckmark>check-box.png</textureCheckmark>
+				<textureCheckmarkNoFocus>check-boxNF.png</textureCheckmarkNoFocus>
+				<markWidth>16</markWidth>
+				<markHeight>16</markHeight>
+				<markalign>right</markalign>
+				<markvalign>middle</markvalign>
+				<markXOff>0</markXOff>
 				<onleft>4</onleft>
 				<onright>4</onright>
 				<onup>4</onup>
@@ -97,8 +102,13 @@
 				<textYOff>8</textYOff>			
 				<textureFocus>togglebutton_on.png</textureFocus>
 				<textureNoFocus>togglebutton_on.png</textureNoFocus>	
-				<textureCheckmark>-</textureCheckmark>
-				<textureCheckmarkNoFocus>-</textureCheckmarkNoFocus>
+				<textureCheckmark>check-box.png</textureCheckmark>
+				<textureCheckmarkNoFocus>check-boxNF.png</textureCheckmarkNoFocus>
+				<markWidth>16</markWidth>
+				<markHeight>16</markHeight>
+				<markalign>right</markalign>
+				<markvalign>middle</markvalign>
+				<markXOff>0</markXOff>
 				<onleft>3</onleft>
 				<onright>3</onright>
 				<onup>3</onup>

@@ -258,11 +258,12 @@
     </control>
     <control>
       <description>Image description</description>
-      <type>label</type>
+      <type>textboxscrollup</type>
       <id>5</id>
       <posX>75</posX>
       <posY>610</posY>
-      <width>640</width>
+      <width>1800</width>
+      <height>120</height>
       <font>font12</font>
       <visible>no</visible>
       <textcolor>FFffffff</textcolor>

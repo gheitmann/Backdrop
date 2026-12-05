@@ -13,7 +13,8 @@
       <posY>540</posY>
       <width>708</width>
       <height>21</height>
-      <texture>osdprogressback.png</texture>
+      <texture>osdprogress.png</texture>
+      <colordiffuse>50ffffff</colordiffuse>
     </control>
     <control>
       <description>progress control</description>

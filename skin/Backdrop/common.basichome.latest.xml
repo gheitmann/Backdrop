@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 <controls>
 
@@ -78,7 +78,7 @@
         <description>Latest Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posX>1600</posX> 
+        <posX>1600</posX>
         <posY>1035</posY>
         <width>320</width>
         <height>40</height>

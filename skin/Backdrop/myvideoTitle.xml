@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version='1.0' encoding='utf-8'?>
 <window>
   <id>25</id>
   <defaultcontrol>2</defaultcontrol>
@@ -376,6 +376,7 @@
       <type>label</type>
       <posX>1320</posX>
       <posY>957</posY>
+      <width>180</width>
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>
       <textcolor>ff7FB1E5</textcolor>

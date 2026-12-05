@@ -506,7 +506,7 @@
 			<width>1050</width>
 			<font>font14</font>
 			<textcolor>ffcccccc</textcolor>
-			<label>STAR RATING:</label>
+			<label>Star Rating:</label>
 			<visible>Control.HasFocus(9879877)|Control.HasFocus(10)|Control.HasFocus(11)</visible>
 			<animation effect="fade" start="0" end="100" time="350" delay="300" reversible="true">visible</animation>
 			<animation effect="fade" start="100" end="0" time="200" reversible="true">hidden</animation>	

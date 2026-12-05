@@ -52,6 +52,10 @@ first `href` after `class="fullImageLink"`. Two independent problems broke that:
 - image captions are cleaned before they reach the image menu: nested wiki links
   (`[[Rathaus Pankow]]`), templates, HTML tags and quote markup are removed, and
   partially cut links from the article parser are stripped as well.
+- revision 4 changes the caption control from `GUILabelControl` to
+  `GUITextScrollUpControl` (skin type `textboxscrollup`), so long descriptions
+  wrap and scroll instead of being clipped. The skin and the DLL must be
+  installed together; revision 3 cannot bind to the new control type.
 
 ## Version constraint
 
