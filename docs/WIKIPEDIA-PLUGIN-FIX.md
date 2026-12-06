@@ -1,5 +1,10 @@
 # Wikipedia plugin image fix
 
+> **Moved:** the maintained plugin now lives in
+> <https://github.com/gheitmann/GUIWikipedia>. DefaultWideHD is its primary
+> skin. This document records the original Backdrop investigation and remains
+> historical background.
+
 The Backdrop skin cannot fix the missing Wikipedia article images: the download
 logic lives in MediaPortal's `GUIWikipedia` window plugin. This note records the
 cause, the patch and how the patched assembly was built.

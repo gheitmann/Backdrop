@@ -1,5 +1,10 @@
 # APOD plugin: NASA feed fix
 
+> **Moved:** the maintained plugin now lives in
+> <https://github.com/gheitmann/APODPlugin>. DefaultWideHD is its primary skin.
+> This document records the original Backdrop investigation and remains
+> historical background.
+
 NASA replaced the old `apod.nasa.gov/apod/` page with a dynamic
 `science.nasa.gov/apod/` page. The plugin's regex parser still looks for
 `<b> Explanation: </b>`, `<b>...</b><br>` and `<IMG SRC="...">`, so the APOD

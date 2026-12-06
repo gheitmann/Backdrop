@@ -17,6 +17,19 @@ Download `Backdrop-Setup-1.39.0.46.exe` from [Releases](https://github.com/gheit
 
 Use architecture-compatible versions of Fanart Handler, Latest Media Handler, and any other external plugins. This repository does not bundle third-party plugin installers or modified MediaPortal core binaries.
 
+## Plugins
+
+Backdrop is a community skin, not a plugin base. Plugin binaries and their
+skins are maintained in separate repositories; DefaultWideHD remains the
+primary skin for standalone plugin releases:
+
+- APOD: <https://github.com/gheitmann/APODPlugin>
+- Wikipedia: <https://github.com/gheitmann/GUIWikipedia>
+
+The APOD and Wikipedia attachments on older Backdrop releases are kept for
+existing links. Use the plugin repositories for current builds, source and
+test evidence.
+
 ## Included changes
 
 - Rebuilt AnyCPU menu editor with optional plugin adapters.

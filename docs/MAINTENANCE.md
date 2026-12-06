@@ -2,6 +2,11 @@
 
 Use this repository as the versioned source for future Backdrop changes. Keep repository content, commit messages, release notes, and reports in English. Chat replies to the owner remain German.
 
+Backdrop is a community skin, not a plugin base. Standalone plugins and their
+skins live in their own repositories; DefaultWideHD is the primary skin for
+those releases. Do not make plugin compatibility depend on Backdrop, and do not
+put third-party plugin binaries into the Backdrop package.
+
 ## Start every update here
 
 Current package version: 1.39.0.46; read `RELEASE-1.39.0.46.md`. The latest tester-driven runtime and installer evidence is BETA5 in `BETA5-BUILD-REPORT.md`. Keep Settings root titles in native visible labels; `window.isvisible` is a visibility condition, not a callable skin expression.
