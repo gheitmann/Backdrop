@@ -13,7 +13,7 @@ MENU_PAGES = (
     'myonlinevideos.xml', 'RadioTime.xml', 'MyRadioLastFM.xml', 'myLyrics.xml',
     'MyMusicPlayingNow.xml', 'MyMusicPlayingNowAnVU.xml',
     'MyMusicPlayingNowLedVU.xml', 'GlobalSearch.Music.xml',
-    'GlobalSearch.Music.Details.xml', 'ShowTimesGUI.xml', 'SubCentral.xml',
+    'GlobalSearch.Music.Details.xml', 'SubCentral.xml',
     '4TR_ProgramInfo.xml', '4TR_RadioGuideSearch.xml', '4TR_RecordedRadio.xml',
     '4TR_RecordedTv.xml', '4TR_RecordedTvInfo.xml', '4TR_TvGuideSearch.xml',
     '4TR_Upcoming.xml', 'infoservice.feeds.xml', 'infoservice.twitter.xml',
@@ -54,7 +54,7 @@ for name in MENU_PAGES:
                        and image.findtext('texture') == 'hiddenmenu_button_fo.png'
                        and image.findtext('description') != 'Animated menu focus background')
         count += 1
-assert count == 265, count
+assert count == 262, count
 
 # Selection controls draw texturebg and use different caption offsets while
 # focused. They do not implement native button textvalign. Keep their native

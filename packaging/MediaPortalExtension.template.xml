@@ -230,13 +230,6 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
-              <LocalFileName>skin/Backdrop/common.facade.showtimes.xml</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{1340e8a0-5fdc-45ca-9c12-770eda644d3f}-common.facade.showtimes.xml</ZipFileName>
-              <DestinationFilename>%Skin%\Backdrop\common.facade.showtimes.xml</DestinationFilename>
-            </FileItem>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
-              <Param1 />
-              <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>skin/Backdrop/common.facade.trailers.xml</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{249bdf06-e8ca-4d51-ba3c-4a3385dc7a4c}-common.facade.trailers.xml</ZipFileName>
               <DestinationFilename>%Skin%\Backdrop\common.facade.trailers.xml</DestinationFilename>
@@ -3306,13 +3299,6 @@
               <LocalFileName>skin/Backdrop/settingsUICalibration.xml</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{3b174d97-570e-48bb-aef7-48bc53033337}-settingsUICalibration.xml</ZipFileName>
               <DestinationFilename>%Skin%\Backdrop\settingsUICalibration.xml</DestinationFilename>
-            </FileItem>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
-              <Param1 />
-              <UpdateOption>AlwaysOverwrite</UpdateOption>
-              <LocalFileName>skin/Backdrop/ShowTimesGUI.xml</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{f994fac3-188f-48b8-9ce6-4fcebd41ef40}-ShowTimesGUI.xml</ZipFileName>
-              <DestinationFilename>%Skin%\Backdrop\ShowTimesGUI.xml</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
               <Param1 />
@@ -11481,13 +11467,6 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
-              <LocalFileName>skin/Backdrop/Media/MP139/hover_ShowTimes.png</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{d1b7711b-5644-4519-8913-967662b4b446}-hover_ShowTimes.png</ZipFileName>
-              <DestinationFilename>%Skin%\Backdrop\Media\MP139\hover_ShowTimes.png</DestinationFilename>
-            </FileItem>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
-              <Param1 />
-              <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>skin/Backdrop/Media/MP139/hover_SkyGoDe.png</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{7b4fc06b-4ced-43d9-814f-18c842e58135}-hover_SkyGoDe.png</ZipFileName>
               <DestinationFilename>%Skin%\Backdrop\Media\MP139\hover_SkyGoDe.png</DestinationFilename>
@@ -16928,7 +16907,7 @@
     </Items>
   </Dependencies>
   <GeneralInfo>
-    <Name>Backdrop MP 1.39 AnyCPU 1.39.0.46</Name>
+    <Name>Backdrop MP 1.39 AnyCPU 1.39.0.47</Name>
     <Id>7aec8315-531b-49b4-ac24-d6b285d039d0</Id>
     <Author>cul8er; local MP 1.39 AnyCPU adaptation</Author>
     <HomePage>https://github.com/gheitmann/Backdrop</HomePage>
@@ -16939,14 +16918,14 @@
       <Major>1</Major>
       <Minor>39</Minor>
       <Build>0</Build>
-      <Revision>46</Revision>
+      <Revision>47</Revision>
     </Version>
     <ExtensionDescription>Experimental Backdrop 1.0.1 port for MediaPortal 1.39. Includes an AnyCPU menu editor. Tested on x64; full x86 runtime testing remains pending. Requires compatible external Fanart Handler and Latest Media Handler plugins. See README.md and docs/VALIDATION.md.</ExtensionDescription>
-    <VersionDescription>Scrollable Wikipedia captions, dialog layout polish and starfield refinement.</VersionDescription>
+    <VersionDescription>Disable legacy ShowTimes skin pages.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>
     </OnlineLocation>
-    <ReleaseDate>2026-11-12T00:00:00</ReleaseDate>
+    <ReleaseDate>2026-12-06T00:00:00</ReleaseDate>
     <Tags>skin,fanart,hd</Tags>
     <Location>
     </Location>
@@ -17209,13 +17188,6 @@
         <LocalFileName>skin/Backdrop/common.facade.recordings2.xml</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{e6722e7f-ecbc-477c-8266-474e4d49f0c9}-common.facade.recordings2.xml</ZipFileName>
         <DestinationFilename>%Skin%\Backdrop\common.facade.recordings2.xml</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>AlwaysOverwrite</UpdateOption>
-        <LocalFileName>skin/Backdrop/common.facade.showtimes.xml</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{1340e8a0-5fdc-45ca-9c12-770eda644d3f}-common.facade.showtimes.xml</ZipFileName>
-        <DestinationFilename>%Skin%\Backdrop\common.facade.showtimes.xml</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
@@ -20289,13 +20261,6 @@
         <LocalFileName>skin/Backdrop/settingsUICalibration.xml</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{3b174d97-570e-48bb-aef7-48bc53033337}-settingsUICalibration.xml</ZipFileName>
         <DestinationFilename>%Skin%\Backdrop\settingsUICalibration.xml</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>AlwaysOverwrite</UpdateOption>
-        <LocalFileName>skin/Backdrop/ShowTimesGUI.xml</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{f994fac3-188f-48b8-9ce6-4fcebd41ef40}-ShowTimesGUI.xml</ZipFileName>
-        <DestinationFilename>%Skin%\Backdrop\ShowTimesGUI.xml</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
@@ -28682,13 +28647,6 @@
         <LocalFileName>skin/Backdrop/Media/MP139/hover_shoutcast.png</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{02daede2-2f38-4e2a-8c5a-7f18d0d65a12}-hover_shoutcast.png</ZipFileName>
         <DestinationFilename>%Skin%\Backdrop\Media\MP139\hover_shoutcast.png</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
-        <Param1 />
-        <UpdateOption>AlwaysOverwrite</UpdateOption>
-        <LocalFileName>skin/Backdrop/Media/MP139/hover_ShowTimes.png</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{d1b7711b-5644-4519-8913-967662b4b446}-hover_ShowTimes.png</ZipFileName>
-        <DestinationFilename>%Skin%\Backdrop\Media\MP139\hover_ShowTimes.png</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
