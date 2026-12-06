@@ -34,12 +34,12 @@ old APOD page with a dynamic site, so the plugin now reads
 downloader fetched the current entry (title, explanation and a 1619x992 image),
 and the AnyCPU DLL loaded in the x64 test client as version 1.0.7.0. The zip
 contains the DLL, patched GPLv3 sources, the original skins and a Backdrop
-`APODPlugin.xml`. See [APOD-PLUGIN-FIX.md](APOD-PLUGIN-FIX.md).
+`APODPlugin.xml`. See [APOD-PLUGIN-FIX.md](https://github.com/gheitmann/APODPlugin/blob/main/docs/APOD-PLUGIN-FIX.md).
 
 Bing Image v1.5.0 could not be rebuilt: five of its six assemblies are x86 and
 obfuscated/protected, and a flag-only AnyCPU conversion fails in the module
 initializer with `OverflowException`. The analysis is recorded in
-[BINGIMAGE-ANYCPU.md](BINGIMAGE-ANYCPU.md); a source or unprotected build is
+[BINGIMAGE-ANYCPU.md](https://github.com/gheitmann/BingImage/blob/main/docs/BINGIMAGE-ANYCPU.md); a source or unprotected build is
 needed.
 
 Verified: 12 Python checks pass, the package reports 2,585 installable and indexed

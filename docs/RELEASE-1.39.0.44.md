@@ -18,7 +18,7 @@
   names before saving. The assembly version stays at 1.39.0.0 because
   `CompatibleVersion("Own")` compares it with `MediaPortal.exe`; a 1.39.0.1
   build was rejected as incompatible and has been withdrawn. See
-  [WIKIPEDIA-PLUGIN-FIX.md](WIKIPEDIA-PLUGIN-FIX.md). The skin package still
+  [WIKIPEDIA-PLUGIN-FIX.md](https://github.com/gheitmann/GUIWikipedia/blob/main/docs/WIKIPEDIA-PLUGIN-FIX.md). The skin package still
   contains no plugin binaries.
 
 Download the single Backdrop-Setup-1.39.0.44.exe and close MediaPortal before installation.

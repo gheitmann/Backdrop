@@ -8,7 +8,8 @@
   MediaWiki API and uses a descriptive user agent, so Wikimedia no longer answers
   the old requests with HTTP 429. The skin package itself stays free of third-party
   plugin binaries.
-- Documents the plugin patch in `docs/WIKIPEDIA-PLUGIN-FIX.md`.
+- Documents the plugin patch in the
+  [GUIWikipedia repository](https://github.com/gheitmann/GUIWikipedia/blob/main/docs/WIKIPEDIA-PLUGIN-FIX.md).
 
 Download the single Backdrop-Setup-1.39.0.42.exe and close MediaPortal before installation.
 
