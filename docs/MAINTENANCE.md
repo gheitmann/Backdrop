@@ -2,10 +2,13 @@
 
 Use this repository as the versioned source for future Backdrop changes. Keep repository content, commit messages, release notes, and reports in English. Chat replies to the owner remain German.
 
-Backdrop is a community skin, not a plugin base. Standalone plugins and their
-skins live in their own repositories; DefaultWideHD is the primary skin for
-those releases. Do not make plugin compatibility depend on Backdrop, and do not
-put third-party plugin binaries into the Backdrop package.
+Backdrop is a self-contained community skin, not the default MediaPortal 1
+skin and not a plugin base. Standalone plugins and their skins live in their
+own repositories; DefaultWideHD is the primary skin for those releases. Do not
+make plugin compatibility depend on Backdrop, and do not add plugin binaries,
+plugin source code, MPE1 packages or plugin development assets to this
+repository. Plugins may optionally ship Backdrop skin files, but supporting
+Backdrop must stay optional and additive.
 
 ## Start every update here
 
