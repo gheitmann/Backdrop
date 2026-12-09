@@ -109,7 +109,7 @@
       <description>Title</description>
       <type>fadelabel</type>
       <id>0</id>
-      <posX>30</posX>
+      <posX>30</posX> 
       <posY>45</posY>
       <width>1350</width>
       <textcolor>ffffffff</textcolor>
@@ -150,7 +150,7 @@
       <posY>0</posY>
       <width>1920</width>
       <height>1080</height>
-      <texture>overlay.mini.nologo.png</texture>
+      <texture>overlay.mini.logo.png</texture>
       <animation effect="slide" start="0,300" end="0,0" time="250" delay="150" acceleration="-0.9" reversible="true">visible</animation>
       <animation effect="slide" start="0,0" end="0,300" time="200" reversible="true">hidden</animation>
       <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
@@ -241,13 +241,145 @@
       <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
       <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
     </control>
+	
+	<!-- ********** Media Info Logos ********** -->
+	<control>
+      <description>Video Resolutions</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>836</posY>
+      <width>80</width>
+      <height>40</height>
+      <colordiffuse>FF000000</colordiffuse>
+      <texture>Logos\VideoResolution\#VideoResolution.png</texture>
+      <animation effect="fade" start="0" end="100" time="350" delay="300" reversible="true">visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="true">hidden</animation>
+      <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+      <visible>string.equals(#VideoResolution)+Control.IsVisible(50)+![facadeview.smallicons|facadeview.largeicons]+Control.isvisible(93761234)</visible>
+    </control>
+    <control>
+      <description>Video Codecs</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1390</posX>
+      <posY>836</posY>
+      <width>80</width>
+      <height>40</height>
+      <colordiffuse>FF000000</colordiffuse>
+      <texture>Logos\VideoCodecs\#VideoCodec.png</texture>
+      <animation effect="fade" start="0" end="100" time="350" delay="300" reversible="true">visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="true">hidden</animation>
+      <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+      <visible>string.equals(#VideoCodec)+Control.IsVisible(50)+![facadeview.smallicons|facadeview.largeicons]+Control.isvisible(93761234)</visible>
+    </control>
+    <control>
+      <description>Video AspectRatio</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1475</posX>
+      <posY>836</posY>
+      <width>80</width>
+      <height>40</height>
+      <colordiffuse>FF000000</colordiffuse>
+      <texture>Logos\VideoAspectRatio\#AspectRatio.png</texture>
+      <animation effect="fade" start="0" end="100" time="350" delay="300" reversible="true">visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="true">hidden</animation>
+      <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+      <visible>string.equals(#AspectRatio)+Control.IsVisible(50)+![facadeview.smallicons|facadeview.largeicons]+Control.isvisible(93761234)</visible>
+    </control>
+    <control>
+      <description>Audio Codecs</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1565</posX>
+      <posY>836</posY>
+      <width>80</width>
+      <height>40</height>
+      <colordiffuse>FF000000</colordiffuse>
+      <texture>Logos\AudioCodecs\#AudioCodec.png</texture>
+      <animation effect="fade" start="0" end="100" time="350" delay="300" reversible="true">visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="true">hidden</animation>
+      <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+      <visible>string.equals(#AudioCodec)+Control.IsVisible(50)+![facadeview.smallicons|facadeview.largeicons]+Control.isvisible(93761234)</visible>
+    </control>
+    <control>
+      <description>Audio Channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1655</posX>
+      <posY>836</posY>
+      <width>80</width>
+      <height>40</height>
+      <colordiffuse>FF000000</colordiffuse>
+      <texture>Logos\AudioChannels\#AudioChannels.png</texture>
+      <animation effect="fade" start="0" end="100" time="350" delay="300" reversible="true">visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="true">hidden</animation>
+      <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+      <visible>string.equals(#AudioChannels)+Control.IsVisible(50)+![facadeview.smallicons|facadeview.largeicons]+Control.isvisible(93761234)</visible>
+    </control>
+    
+    <control>
+	  <description>Subtitles</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1745</posX>
+      <posY>836</posY>
+      <width>80</width>
+      <height>40</height>
+      <colordiffuse>FF000000</colordiffuse>
+      <texture>Logos\Misc\subtitles.png</texture>
+      <animation effect="fade" start="0" end="100" time="350" delay="300" reversible="true">visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="true">hidden</animation>
+      <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+      <visible>string.equals(#HasSubtitles, True)+Control.IsVisible(50)+![facadeview.smallicons|facadeview.largeicons]+Control.isvisible(93761234)</visible>
+    </control>
+    <control>
+	  <description>No subtitles</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1745</posX>
+      <posY>836</posY>
+      <width>80</width>
+      <height>40</height>
+      <colordiffuse>FF000000</colordiffuse>
+      <texture>Logos\Misc\nosubtitles.png</texture>
+      <animation effect="fade" start="0" end="100" time="350" delay="300" reversible="true">visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="true">hidden</animation>
+      <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+      <visible>!string.equals(#HasSubtitles, True)+Control.IsVisible(50)+![facadeview.smallicons|facadeview.largeicons]+Control.isvisible(93761234)</visible>
+    </control>
+	<control>
+        <description>Studio Logo</description>
+        <type>image</type>
+        <id>0</id>
+		<posX>1835</posX>
+        <posY>836</posY>
+        <width>80</width>
+        <height>40</height>
+        <texture>#fanarthandler.movie.studios.selected.single</texture>
+        <keepaspectratio>yes</keepaspectratio> 
+		<colordiffuse>FF000000</colordiffuse>
+		<animation effect="fade" start="0" end="100" time="350" delay="300" reversible="true">visible</animation>
+        <animation effect="fade" start="100" end="0" time="200" reversible="true">hidden</animation>
+        <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+        <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+		<visible>Control.IsVisible(50)+![facadeview.smallicons|facadeview.largeicons]+Control.isvisible(93761234)</visible>
+      </control>
     <control>
       <description>Year Title</description>
       <type>label</type>
       <id>0</id>
       <posX>1320</posX>
-      <posY>845</posY>
-      <width>480</width>
+      <posY>891</posY>
+      <width>190</width>
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>
       <textcolor>ff7FB1E5</textcolor>
@@ -264,9 +396,9 @@
       <description>Year Value</description>
       <type>label</type>
       <id>0</id>
-      <posX>1510</posX>
-      <posY>845</posY>
-      <width>480</width>
+      <posX>1530</posX>
+      <posY>891</posY>
+      <width>380</width>
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>
       <textcolor>ffffffff</textcolor>
@@ -281,10 +413,11 @@
     </control>
     <control>
       <description>Episode Rating Title</description>
-      <label>#SkinTranslation.Translations.Rating.Label</label>
+      <label>204</label>
       <type>label</type>
       <posX>1320</posX>
-      <posY>882</posY>
+      <posY>928</posY>
+	  <width>190</width>
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>
       <textcolor>ff7FB1E5</textcolor>
@@ -300,8 +433,8 @@
       <description>Episode Rating Value</description>
       <label>#rating</label>
       <type>label</type>
-      <posX>1510</posX>
-      <posY>882</posY>
+      <posX>1530</posX>
+      <posY>928</posY>
       <width>235</width>
       <font>font14</font>
       <shadowAngle>45</shadowAngle>
@@ -317,8 +450,8 @@
     <control>
       <type>imagelist</type>
       <id>0</id>
-      <posX>1600</posX>
-      <posY>884</posY>
+      <posX>1630</posX>
+      <posY>930</posY>
       <textureWidth>32</textureWidth>
       <textureHeight>32</textureHeight>
       <subitems>
@@ -340,7 +473,8 @@
       <label>299</label>
       <type>label</type>
       <posX>1320</posX>
-      <posY>920</posY>
+      <posY>965</posY>
+	  <width>190</width>
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>
       <textcolor>ff7FB1E5</textcolor>
@@ -356,9 +490,9 @@
       <description>Runtime Value</description>
       <label>#runtime</label>
       <type>label</type>
-      <posX>1510</posX>
-      <posY>920</posY>
-      <width>400</width>
+      <posX>1530</posX>
+      <posY>965</posY>
+      <width>380</width>
       <font>font14</font>
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>
@@ -375,8 +509,8 @@
       <label>199</label>
       <type>label</type>
       <posX>1320</posX>
-      <posY>957</posY>
-      <width>180</width>
+      <posY>1002</posY>
+      <width>190</width>
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>
       <textcolor>ff7FB1E5</textcolor>
@@ -392,9 +526,9 @@
       <description>Director Value</description>
       <label>#director</label>
       <type>label</type>
-      <posX>1510</posX>
-      <posY>957</posY>
-      <width>400</width>
+      <posX>1530</posX>
+      <posY>1002</posY> 
+      <width>380</width>
       <font>font14</font>
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>
@@ -408,10 +542,11 @@
     </control>
     <control>
       <description>Rating Title</description>
-      <label>#SkinTranslation.Translations.Rating.Label</label>
+      <label>173</label> 
       <type>label</type>
       <posX>1320</posX>
-      <posY>994</posY>
+      <posY>1039</posY>
+      <width>190</width>	  
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>
       <textcolor>ff7FB1E5</textcolor>
@@ -427,9 +562,9 @@
       <description>Rating Value</description>
       <label>#mpaarating</label>
       <type>label</type>
-      <posX>1510</posX>
-      <posY>994</posY>
-      <width>400</width>
+      <posX>1530</posX>
+      <posY>1039</posY> 
+      <width>380</width>
       <font>font14</font>
       <shadowAngle>45</shadowAngle>
       <shadowDistance>1</shadowDistance>

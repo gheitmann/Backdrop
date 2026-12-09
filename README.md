@@ -2,7 +2,7 @@
 
 Experimental port of cul8er's **Backdrop 1.0.1** skin to **MediaPortal 1.39**.
 
-Current release: **1.39.0.46**. See the [English release notes](docs/RELEASE-1.39.0.46.md) and
+Current release: **1.39.0.47**. See the [English release notes](docs/RELEASE-1.39.0.47.md) and
 [validation evidence](docs/VALIDATION.md).
 
 The owner reports no Defender detections in recent versions. The historical
@@ -11,9 +11,9 @@ this is not a certification of every antivirus product.
 
 ## Install
 
-Download `Backdrop-Setup-1.39.0.46.exe` from [Releases](https://github.com/gheitmann/Backdrop/releases), close MediaPortal and run the single executable. Back up any existing Backdrop installation first.
+Download `Backdrop-Setup-1.39.0.47.exe` from [Releases](https://github.com/gheitmann/Backdrop/releases), close MediaPortal and run the single executable. Back up any existing Backdrop installation first.
 
-`Backdrop-Setup-1.39.0.46.exe` combines the skin MPE1 with the buffered installer UI in one executable. Initialization and client-folder discovery run automatically; no companion files or manual PowerShell steps are required. See [installer instructions](docs/INSTALLER-UI.md). The setup uses an isolated installer presentation copy without replacing the installed Extension Installer.
+`Backdrop-Setup-1.39.0.47.exe` combines the skin MPE1 with the buffered installer UI in one executable. Initialization and client-folder discovery run automatically; no companion files or manual PowerShell steps are required. See [installer instructions](docs/INSTALLER-UI.md). The setup uses an isolated installer presentation copy without replacing the installed Extension Installer.
 
 Use architecture-compatible versions of Fanart Handler, Latest Media Handler, and any other external plugins. This repository does not bundle third-party plugin installers or modified MediaPortal core binaries.
 
@@ -39,6 +39,8 @@ Use architecture-compatible versions of Fanart Handler, Latest Media Handler, an
 - Shortened artist/album toggle captions to the current target view.
 - Added an optional, separate installer presentation helper for readable buttons and reduced repainting.
 - Added click and drag seeking to the native music Now Playing progress bar.
+- Added High_Five's full-page video and actor information layouts, media logos
+  and localized age-rating captions to the video screens.
 
 See [validation and limitations](docs/VALIDATION.md) and [maintenance guidance](docs/MAINTENANCE.md). The existing checklist remains 36/37 passed (97.3%) and one blocked, carried forward from ALPHA9. The separate [V6 feedback review](docs/V6-FEEDBACK-REVIEW.md) records new settings/guide checks and user-confirmed TuneIn operation. New targeted topbar evidence and remaining input limits are documented. See the optional [installer UI helper](docs/INSTALLER-UI.md); the ordinary MPE1 does not change the installed Extension Installer. The original-TVGuide checklist remains 8/9 passed (88.9%), carried forward, with active Live TV preview blocked by missing test tuners. New caption checks pass 3/3; exact scope is recorded in validation. This is **not** an overall compatibility percentage.
 
@@ -68,7 +70,7 @@ python tools/package.py
 
 Review the rebuilt DLL and assembly version before refreshing the payload hashes. The refresh records an intentional payload change; it is not a compatibility test. To package the unchanged checked-in reference DLL, skip the editor build and hash refresh.
 
-`python tools/package.py` writes the versioned MPE1 for the current package version (1.39.0.46) to `dist/`. Packaging can also use the checked-in reference DLL. GitHub Actions validates the payload and builds an installer artifact; it does not run the MediaPortal GUI or compile the editor against MediaPortal binaries.
+`python tools/package.py` writes the versioned MPE1 for the current package version (1.39.0.47) to `dist/`. Packaging can also use the checked-in reference DLL. GitHub Actions validates the payload and builds an installer artifact; it does not run the MediaPortal GUI or compile the editor against MediaPortal binaries.
 
 ## Credits
 
