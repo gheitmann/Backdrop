@@ -27,9 +27,6 @@ for record in audit['files']:
             if control.findtext('visible') != 'no' and node.tag.lower() in ('texture', 'texturefocus', 'texturenofocus', 'textureup', 'texturedown',
                                     'textureupfocus', 'texturedownfocus', 'texturebg',
                                     'alttexturefocus', 'alttexturenofocus') and value and not value.startswith(('#', '-')):
-                if value in ('BH extensions_gradient.png',):
-                    # artwork requested by High_Five, not yet supplied; recorded in skin-reference-baseline.json
-                    continue
                 assert (SKIN / 'Media' / value.replace('\\', '/')).is_file(), (record['file'], value)
 slide = SKIN / 'slideshow.xml'
 assert hashlib.sha256(slide.read_bytes()).hexdigest() == audit['slideshow']['sha256']

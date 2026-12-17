@@ -1,7 +1,6 @@
 {
   "scope": "Static references that intentionally resolve outside this skin. Remove an entry when its asset is added; check_skin_references.py rejects new unresolved references.",
   "unresolved_textures": {
-    "BH extensions_gradient.png": "Extensions page background gradient requested by High_Five; artwork not yet in the skin.",
     "BH Sports.jpg": "MySports plugin page; the plugin ships its own artwork.",
     "BH Webradio.jpg": "MyWebradio page artwork that is not part of the current skin.",
     "Classic\\VU1Peak.png": "Legacy VU/LED page artwork that is not part of the current skin.",

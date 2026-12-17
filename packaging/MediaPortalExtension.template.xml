@@ -10312,6 +10312,13 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>skin/Backdrop/Media/BH extensions_gradient.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{28948b8b-5356-4c0a-8d2a-1582895a2573}-BH extensions_gradient.png</ZipFileName>
+              <DestinationFilename>%Skin%\Backdrop\Media\BH extensions_gradient.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>skin/Backdrop/Media/MP139/BH fileexplorer.jpg</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{f7d84b87-11cd-44ee-8c18-34d318cfb0fc}-BH fileexplorer.jpg</ZipFileName>
               <DestinationFilename>%Skin%\Backdrop\Media\MP139\BH fileexplorer.jpg</DestinationFilename>
@@ -16927,7 +16934,7 @@
     </Items>
   </Dependencies>
   <GeneralInfo>
-    <Name>Backdrop MP 1.39 AnyCPU 1.39.0.49</Name>
+    <Name>Backdrop MP 1.39 AnyCPU 1.39.0.50</Name>
     <Id>7aec8315-531b-49b4-ac24-d6b285d039d0</Id>
     <Author>cul8er; local MP 1.39 AnyCPU adaptation</Author>
     <HomePage>https://github.com/gheitmann/Backdrop</HomePage>
@@ -16938,10 +16945,10 @@
       <Major>1</Major>
       <Minor>39</Minor>
       <Build>0</Build>
-      <Revision>49</Revision>
+      <Revision>50</Revision>
     </Version>
     <ExtensionDescription>Experimental Backdrop 1.0.1 port for MediaPortal 1.39. Includes an AnyCPU menu editor. Tested on x64; full x86 runtime testing remains pending. Requires compatible external Fanart Handler and Latest Media Handler plugins. See README.md and docs/VALIDATION.md.</ExtensionDescription>
-    <VersionDescription>Revised Extensions info and settings pages from High_Five.</VersionDescription>
+    <VersionDescription>Adds the Extensions page gradient background supplied by High_Five.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>
     </OnlineLocation>
@@ -27516,6 +27523,13 @@
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/BH extensions_gradient.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{28948b8b-5356-4c0a-8d2a-1582895a2573}-BH extensions_gradient.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\BH extensions_gradient.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
         <LocalFileName>skin/Backdrop/Media/MP139/BH fileexplorer.jpg</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{f7d84b87-11cd-44ee-8c18-34d318cfb0fc}-BH fileexplorer.jpg</ZipFileName>
         <DestinationFilename>%Skin%\Backdrop\Media\MP139\BH fileexplorer.jpg</DestinationFilename>
@@ -35073,13 +35087,49 @@
         <ZipFileName>Installer{CopyFile}\{b1a5d625-fe32-5cab-8e38-7a67f15e533b}-worldweatherlite.png</ZipFileName>
         <DestinationFilename>%Skin%\Backdrop\Media\worldweatherlite.png</DestinationFilename>
       </FileItem>
-    <FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/VideoArtist_overlay_big.png</LocalFileName><ZipFileName>Installer{CopyFile}\{9cb6fa8b-ba6b-5f87-85d9-f8e8d577bdf0}-VideoArtist_overlay_big.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\VideoArtist_overlay_big.png</DestinationFilename></FileItem>
-<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/VideoArtist_overlay_small.png</LocalFileName><ZipFileName>Installer{CopyFile}\{6d9d7c25-8824-56e6-81cb-c53d8aa8e91e}-VideoArtist_overlay_small.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\VideoArtist_overlay_small.png</DestinationFilename></FileItem>
-<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/Videooverlay_listcontrol_big.png</LocalFileName><ZipFileName>Installer{CopyFile}\{57b3b5b5-2c24-5ac1-be8d-8da9ad09a509}-Videooverlay_listcontrol_big.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\Videooverlay_listcontrol_big.png</DestinationFilename></FileItem>
-<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/Videooverlay_listcontrol_small.png</LocalFileName><ZipFileName>Installer{CopyFile}\{33cf9e8a-6d31-5ce1-a1e6-184f7d932a48}-Videooverlay_listcontrol_small.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\Videooverlay_listcontrol_small.png</DestinationFilename></FileItem>
-<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/video_frame_rounder_corners.png</LocalFileName><ZipFileName>Installer{CopyFile}\{e3541704-6f53-5ab3-a6d9-275172bd80d8}-video_frame_rounder_corners.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\video_frame_rounder_corners.png</DestinationFilename></FileItem>
-<FileItem InstallType="CopyFile" SystemFile="false" Modified="true"><Param1 /><UpdateOption>AlwaysOverwrite</UpdateOption><LocalFileName>skin/Backdrop/Media/defaultActorBig.png</LocalFileName><ZipFileName>Installer{CopyFile}\{27d76d3a-f1dd-5682-8bc4-880ba22fe36d}-defaultActorBig.png</ZipFileName><DestinationFilename>%Skin%\Backdrop\Media\defaultActorBig.png</DestinationFilename></FileItem>
-</Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/VideoArtist_overlay_big.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9cb6fa8b-ba6b-5f87-85d9-f8e8d577bdf0}-VideoArtist_overlay_big.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\VideoArtist_overlay_big.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/VideoArtist_overlay_small.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6d9d7c25-8824-56e6-81cb-c53d8aa8e91e}-VideoArtist_overlay_small.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\VideoArtist_overlay_small.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/Videooverlay_listcontrol_big.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{57b3b5b5-2c24-5ac1-be8d-8da9ad09a509}-Videooverlay_listcontrol_big.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\Videooverlay_listcontrol_big.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/Videooverlay_listcontrol_small.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{33cf9e8a-6d31-5ce1-a1e6-184f7d932a48}-Videooverlay_listcontrol_small.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\Videooverlay_listcontrol_small.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/video_frame_rounder_corners.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e3541704-6f53-5ab3-a6d9-275172bd80d8}-video_frame_rounder_corners.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\video_frame_rounder_corners.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/Media/defaultActorBig.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{27d76d3a-f1dd-5682-8bc4-880ba22fe36d}-defaultActorBig.png</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\Media\defaultActorBig.png</DestinationFilename>
+      </FileItem>
+    </Items>
   </UniqueFileList>
   <ProjectSettings />
 </PackageClass>
