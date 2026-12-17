@@ -1,23 +1,50 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <!--version="1.0" encoding="utf-8" standalone="yes"-->
+																			
+																			   
+																			
 <window>
   <id>803</id>
   <defaultcontrol>50</defaultcontrol>
-  <allowoverlay>yes</allowoverlay>
+  <allowoverlay>no</allowoverlay>
   <controls>
+
     <control>
-      <description>BG</description>
+      <description>BACKGROUND</description>
+      <id>0</id>
       <type>image</type>
-      <id>1</id>
-      <texture>#(iif(string.equals(#DayNight.Period,'morning'),'Modern/Morning/settings-console.png',iif(string.equals(#DayNight.Period,'noon'),'Modern/Noon/settings-console.png',iif(string.equals(#DayNight.Period,'day'),'Modern/Day/settings-console.png','Modern/settings-console.png'))))</texture>
+      <posX>0</posX>
+      <posY>0</posY>
       <width>1920</width>
       <height>1080</height>
-      <colordiffuse>90ffffff</colordiffuse>
+      <texture>BH extensions_gradient.png</texture>
+      <colordiffuse>ffffffff</colordiffuse>
     </control>
-    <control><description>Backdrop Settings heading</description><type>label</type><id>0</id><posX>65</posX><posY>65</posY><width>1700</width><height>80</height><font>font32</font><textcolor>ff7FB1E5</textcolor><label>#currentmodule</label></control>
-    <import>common.time.xml</import>
     <control>
-      <description>General Overlay</description>
+	  <description>panel</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>overlay.transparent23.png</texture>
+	  <colordiffuse>d9ffffff</colordiffuse>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+	<control>
+      <description>panel</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background.header.png</texture> 
+      <colordiffuse>99ffffff</colordiffuse>
+    </control>	
+    <control>
+      <description>Overlay</description>
       <id>0</id>
       <type>image</type>
       <posX>0</posX>
@@ -25,11 +52,25 @@
       <width>1920</width>
       <height>1080</height>
       <texture>overlay.default.png</texture>
+	  <colordiffuse>40ffffff</colordiffuse>
     </control>
+	
+    <import>common.time.xml</import>
+	 
+	<control>
+        <type>image</type>
+        <posX>39</posX>
+        <posY>117</posY>
+        <width>1920</width>
+        <height>1080</height>
+        <texture>MP139\overlay_left.png</texture>
+        <colordiffuse>ffffffff</colordiffuse> 
+    </control>
+	
     <control>
       <type>actiongroup</type>
       <description>action menu</description>
-      <defaultcontrol>2</defaultcontrol>
+	  <defaultcontrol>2</defaultcontrol>
       <onexit>50</onexit>
       <buttonX>0</buttonX>
       <buttonY>-60</buttonY>
@@ -40,33 +81,25 @@
       <width>480</width>
       <height>1080</height>
       <dimColor>00ffffff</dimColor>
-      <control>
-        <type>image</type>
-        <id>0</id>
-        <width>1920</width>
-        <height>1080</height>
-        <texture>black.png</texture>
-        <colordiffuse>90000000</colordiffuse>
-      </control>
+     <animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
+     <animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+	
       <control>
         <type>image</type>
         <posX>39</posX>
         <posY>117</posY>
         <width>480</width>
-        <height>886</height>
-        <texture>black_transp_overlay2.png</texture>
-        <colorDiffuse>fffffffff</colorDiffuse>
-        <visible>!Control.HasFocus(50)</visible>
-        <animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
-        <animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+        <height>300</height>
+        <texture>black_transp_overlay2.png</texture>    
+        <colorDiffuse>ffffffff</colorDiffuse>
       </control>
       <control>
         <description>group element</description>
         <type>group</type>
         <animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
         <animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
-        <posX>75</posX>
-        <posY>181</posY>
+        <posX>25</posX>
+        <posY>420</posY>
         <layout>StackLayout</layout>
         <visible>!Control.HasFocus(50)</visible>
         <control>
@@ -74,32 +107,92 @@
           <type>button</type>
           <id>2</id>
           <label>#MPEI.Translation.Sections.Label</label>
+		  <height>63</height>
+		  <width>600</width>
+		  <font>font14BC</font>
+		  <textXOff>25</textXOff>
+          <textalign>left</textalign>
+          <textvalign>middle</textvalign>
+		  <textureFocus>listbg_fo.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
           <onleft>50</onleft>
           <onright>50</onright>
           <onup>17</onup>
+		  <ondown>3</ondown>				
         </control>
+		<control>
+          <description>Restore Defaults (optional, ID 3 ist in GUISettings gebunden)</description>
+          <type>button</type>
+          <id>3</id>
+          <label>#MPEI.Translation.RestoreDefaults.Label</label>
+		  <height>63</height>
+		  <width>600</width>
+		  <font>font14BC</font>
+		  <textXOff>25</textXOff>
+          <textalign>left</textalign>
+          <textvalign>middle</textvalign>
+		  <textureFocus>listbg_fo.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <onleft>2</onleft>
+          <onright>50</onright>
+          <onup>2</onup>
+          <ondown>2</ondown>
+        </control>		 
       </control>
     </control>
-    <import>common.facade.settings.extensions.xml</import>
+    <control>
+      <description>List of settings</description>
+      <type>facadeview</type>
+      <id>50</id>
+      <control>
+        <description>listcontrol</description>
+        <type>listcontrol</type>
+        <id>50</id>
+		<posX>25</posX>
+        <posY>181</posY>
+        <width>1000</width>
+        <height>750</height>
+		<textXOff>25</textXOff>
+        <textalign>left</textalign>
+        <textvalign>middle</textvalign>
+        <font>font14BC</font>
+		<font2>font14BC</font2>
+        <scrollOffset>4</scrollOffset>
+        <textXOff>24</textXOff>
+        <textXOff2>980</textXOff2> 
+        <itemWidth>-</itemWidth>
+        <itemHeight>-</itemHeight>
+        <textureFocus>listbg_fo.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <textcolor>ffffffff</textcolor>
+        <textcolor2>ff6aa5cb</textcolor2>
+        <selectedColor>ffffffff</selectedColor>
+        <selectedColor2>ffffffff</selectedColor2>
+        <scrollbarWidth>20</scrollbarWidth>
+        <showScrollbar>yes</showScrollbar>
+		<onleft>2</onleft>
+        <onright>2</onright>
+		<unfocusedAlpha>160</unfocusedAlpha>
+      </control>
+    </control>
     <control>
       <type>label</type>
-      <posX>1490</posX>
+      <posX>1330</posX>
       <posY>260</posY>
       <label>#MPEI.Translation.Description.Label</label>
-      <textcolor>ff00aaff</textcolor>
-      <font>font12</font>
+      <textcolor>ff6aa5cb</textcolor>
+      <font>font20</font>
       <animation effect="Fade" time="250">WindowOpen</animation>
       <animation effect="Fade" time="100">WindowClose</animation>
       <visible>!string.equals(#MPE.Selection.Description,)</visible>
     </control>
     <control>
       <type>textboxscrollup</type>
-      <posX>1490</posX>
-      <posY>305</posY>
-      <width>400</width>
+      <posX>1330</posX>
+      <posY>325</posY>
+      <width>480</width>
       <height>700</height>
-      <font>font11</font>
-      <textcolor>lightgray</textcolor>
+      <font>font14</font>
       <label>#MPE.Selection.Description</label>
       <animation effect="Fade" time="250">WindowOpen</animation>
       <animation effect="Fade" time="100">WindowClose</animation>

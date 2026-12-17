@@ -1,5 +1,7 @@
 # Current validation and historical evidence
 
+1.39.0.49 (17 December 2026): adopts High_Five's revised Extensions info and settings pages (windows 804 and 803) in `myextensions2info.xml` / `myextensions2settings.xml` and their `mp139.` copies. Texture references were aligned with the shipped files (`MP139\status_new.png`, `MP139\status_editorpick.png`, `MP139\overlay_left.png`, `black_transp_overlay2.png`), malformed colour and element values were corrected, and `tools/check_skin_references.py` passes with one recorded unresolved texture (`BH extensions_gradient.png`, artwork not yet supplied). The provided files and their repairs are listed in [release notes](RELEASE-1.39.0.49.md); the pages still need a visual check in the running client.
+
 1.39.0.48 (17 December 2026): brings back the ShowTimes skin page for the new ShowTimes plugin (window 7111992, same control set 50-59/2/3/4, Backdrop menu buttons for 2/3/4). `ShowTimesGUI.xml`, `Media/MP139/hover_ShowTimes.png`, the BasicHome define `#VIDEO5`, the window-ID inventory and both package lists are restored; `legacy/ShowTimes/` keeps the files of the discontinued plugin for
 reference. Verified in the x64 client with the new ShowTimes plugin: the log shows
 `ShowTimes: controls list=True facade=False details=True`, 95 entries and no
