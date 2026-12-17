@@ -97,10 +97,12 @@ assert len(sudoku) == 8
 for top, bottom in zip(sudoku, sudoku[1:]):
     assert int(top.findtext('posY')) + int(top.findtext('height')) + 2 <= int(bottom.findtext('posY'))
 plugin = next(c for c in ET.parse(SKIN / 'myHomePlugIns.xml').getroot().findall('.//control')
-              if c.findtext('id') == '50')
-assert plugin.findtext('type') == 'menu'  # Retain native plugin routing/binding.
-assert int(plugin.findtext('buttonTextXOff')) >= 24
-assert int(plugin.findtext('buttonOffset')) == 0
+              if c.findtext('type') == 'facadeview' and c.findtext('id') == '50')
+assert plugin.findtext('type') == 'facadeview'  # Retain native plugin routing/binding.
+plugin_list = next(c for c in plugin.findall('control')
+                   if c.findtext('type') == 'listcontrol' and c.findtext('id') == '50')
+assert int(plugin_list.findtext('textXOff')) + 10 == 24
+assert plugin_list.findtext('itemWidth') == '0' and plugin_list.findtext('itemHeight') == '0'
 print(f'PASS: {count} menu rows across {len(MENU_PAGES)} pages; {selector_count} native selection rows; non-overlapping Sudoku rows; plugin text inset 24px.')
 
 # Native StackLayout must contain native buttons directly; nested group cells

@@ -38,38 +38,41 @@
     </control>
     <control>
       <description>Menu</description>
-      <type>menu</type>
-      <id>50</id>
-      <posY>560</posY>
-      <posX>1299</posX>
-      <height>562</height>
-      <width>615</width>
-      <textcolor>ffffffff</textcolor>
-      <textColorNoFocus>ffc9c9c9</textColorNoFocus>
-      <dimColor>0x99ffffff</dimColor>
-      <buttonTextXOff>24</buttonTextXOff>
-      <buttonTextYOff>0</buttonTextYOff>
-      <buttonOffset>0</buttonOffset>
-      <buttonFont>font16</buttonFont>
-      <buttonHeight>45</buttonHeight>
-      <spaceBetweenButtons>0</spaceBetweenButtons>
-      <numberOfButtons>11</numberOfButtons>
-      <textureButtonFocus>playlist_sub_focus2.png</textureButtonFocus>
-      <textureButtonNoFocus>playlist_sub_nofocus1.png</textureButtonNoFocus>
-      <hoverX>0</hoverX>
-      <hoverY>0</hoverY>
-      <hoverWidth>1280</hoverWidth>
-      <hoverHeight>720</hoverHeight>
-      <hoverKeepAspectratio>yes</hoverKeepAspectratio>
-      <scrollTime>120</scrollTime>
-      <scrollTimeMin>50</scrollTimeMin>
-      <textureBackground>-</textureBackground>
-      <font>font16</font>
-      <!--<shadowAngle>45</shadowAngle>
-  <shadowDistance>1</shadowDistance>
-  <shadowColor>FF000000</shadowColor>-->
+      <type>group</type>
       <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
       <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+      <control>
+        <description>Menu</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>Menu list</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>1299</posX>
+          <posY>560</posY>
+          <width>615</width>
+          <height>540</height>
+          <textureHeight>45</textureHeight>
+          <spaceBetweenItems>0</spaceBetweenItems>
+          <itemWidth>0</itemWidth>
+          <itemHeight>0</itemHeight>
+          <IconXOff>0</IconXOff>
+          <IconYOff>0</IconYOff>
+          <font>font16</font>
+          <textcolor>ffffffff</textcolor>
+          <textcolorNoFocus>ffc9c9c9</textcolorNoFocus>
+          <unfocusedAlpha>255</unfocusedAlpha>
+          <dimColor>99ffffff</dimColor>
+          <textXOff>14</textXOff>
+          <textYOff>-2</textYOff>
+          <textvisible2>off</textvisible2>
+          <textureFocus>playlist_sub_focus2.png</textureFocus>
+          <textureNoFocus>playlist_sub_nofocus1.png</textureNoFocus>
+          <spinPosX>10000</spinPosX>
+          <spinPosY>10000</spinPosY>
+        </control>
+      </control>
     </control>
     <control>
       <description>Window Header</description>
