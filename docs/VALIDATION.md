@@ -1,5 +1,12 @@
 # Current validation and historical evidence
 
+1.39.0.48 (17 December 2026): brings back the ShowTimes skin page for the new ShowTimes plugin (window 7111992, same control set 50-59/2/3/4, Backdrop menu buttons for 2/3/4). `ShowTimesGUI.xml`, `Media/MP139/hover_ShowTimes.png`, the BasicHome define `#VIDEO5`, the window-ID inventory and both package lists are restored; `legacy/ShowTimes/` keeps the files of the discontinued plugin for
+reference. Verified in the x64 client with the new ShowTimes plugin: the log shows
+`ShowTimes: controls list=True facade=False details=True`, 95 entries and no
+missing-control warning for `Backdrop\ShowTimesGUI.xml`; `tools/validate.py`
+validates 2,590 payload files and 572 skin XML files. See
+[release notes](RELEASE-1.39.0.48.md).
+
 1.39.0.47 (9 December 2026): adopts High_Five's new `DialogVideoInfo.xml` and `DialogVideoArtistInfo.xml` layouts, the myvideoTitle media-logo/age-rating update and six new artwork files; the legacy ShowTimes skin pages remain deactivated. `tools/validate.py` validates 2,588 payload files and 571 skin XML files, and `tools/check_skin_references.py` resolves all textures, fonts, imports and MP 1.39 window IDs. The actor progress bar still depends on the plugin's percentage value; the dialog layout needs a visual check in the running client. See [release notes](RELEASE-1.39.0.47.md).
 
 5 December 2026 (plugin follow-up): the APOD plugin was rebuilt from its public GPLv3 source as AnyCPU version 1.0.6.0 and now reads the NASA APOD RSS feed instead of the dynamic HTML page. A console harness fetched the current entry (MESSENGER's First Day, 1619x992 image), and the DLL loaded in the x64 test client. Bing Image v1.5.0 remains blocked: five assemblies are x86 and protected, and a CorFlags-only conversion fails in the module initializer with OverflowException; no patched build was published. See [APOD-PLUGIN-FIX.md](https://github.com/gheitmann/APODPlugin/blob/main/docs/APOD-PLUGIN-FIX.md) and [BINGIMAGE-ANYCPU.md](https://github.com/gheitmann/BingImage/blob/main/docs/BINGIMAGE-ANYCPU.md).
