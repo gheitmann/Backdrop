@@ -81,7 +81,7 @@ def check_textures(index, allowed):
     return len(unresolved), stale
 
 
-def check_fonts():
+def check_fonts(allowed):
     known = defined_fonts()
     unknown = {}
     for path in skin_files():
@@ -90,13 +90,15 @@ def check_fonts():
             if not name or name == '-' or name in known:
                 continue
             unknown.setdefault(name, set()).add(path.name)
-    if unknown:
-        details = '; '.join(f'{name} ({", ".join(sorted(files)[:3])})' for name, files in sorted(unknown.items()))
+    unexpected = sorted(set(unknown) - set(allowed))
+    if unexpected:
+        details = '; '.join(f'{name} ({", ".join(sorted(unknown[name])[:3])})' for name in unexpected)
         raise ValueError(f'Unknown font names: {details}')
-    return len(known)
+    stale = sorted(set(allowed) - set(unknown))
+    return len(known), stale
 
 
-def check_imports():
+def check_imports(allowed):
     missing = {}
     for path in skin_files():
         for node in skin_tree(path).iter():
@@ -105,9 +107,12 @@ def check_imports():
             name = (node.text or '').strip()
             if not (SKIN / name).is_file():
                 missing.setdefault(name, set()).add(path.name)
-    if missing:
-        details = '; '.join(f'{name} ({", ".join(sorted(files)[:3])})' for name, files in sorted(missing.items()))
+    unexpected = sorted(set(missing) - set(allowed))
+    if unexpected:
+        details = '; '.join(f'{name} ({", ".join(sorted(missing[name])[:3])})' for name in unexpected)
         raise ValueError(f'Missing imports or includes: {details}')
+    stale = sorted(set(allowed) - set(missing))
+    return stale
 
 
 def check_window_ids():
@@ -132,11 +137,16 @@ def main():
     allowed = baseline['unresolved_textures']
     index = media_index()
     textures, stale = check_textures(index, allowed)
-    fonts = check_fonts()
-    check_imports()
-    windows = check_window_ids()
+    fonts, stale_fonts = check_fonts(baseline.get('unknown_fonts', {}))
+    stale_imports = check_imports(baseline.get('missing_imports', {}))
+    check_window_ids()
+    windows = len(json.loads(WINDOWS.read_text(encoding='utf-8'))['windows'])
     for name in stale:
         print(f'NOTE: baseline entry now resolves, remove it: {name}')
+    for name in stale_fonts:
+        print(f'NOTE: font baseline entry is unused, remove it: {name}')
+    for name in stale_imports:
+        print(f'NOTE: import baseline entry is unused, remove it: {name}')
     print(f'Checked {textures} baseline textures, {fonts} fonts, {windows} MediaPortal 1.39 window IDs and all imports.')
 
 

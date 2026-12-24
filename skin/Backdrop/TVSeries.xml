@@ -1055,5 +1055,31 @@
       <keepaspectratio>yes</keepaspectratio>
       <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
     </control>
-  </controls>
+  
+    <control>
+      <description>compatibility stub: filterButton</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>compatibility stub: loadingImage</description>
+      <type>image</type>
+      <id>526</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    </controls>
 </window>

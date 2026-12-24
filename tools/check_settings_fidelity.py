@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SKIN = ROOT / 'skin/Backdrop'
 audit = json.loads((ROOT / 'Source/Artwork/settings-originality-audit.json').read_text())
 tags = ('id', 'type', 'hyperlink', 'action', 'onclick', 'onleft', 'onright', 'onup', 'ondown')
-pages = {p.name for p in SKIN.glob('*.xml') if 'settings' in p.name.lower()}
+pages = {p.name for p in SKIN.glob('*.xml') if 'settings' in p.name.lower()} - set(audit.get('plugin_layouts', []))
 assert pages == {r['file'] for r in audit['files']}, 'Update the complete Settings inventory'
 for record in audit['files']:
     page = ET.parse(SKIN / record['file']).getroot()

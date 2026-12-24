@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <controls>
     <control>
@@ -7,7 +7,7 @@
       <posY>458</posY>
       <width>510</width>
       <align>center</align>
-      <label>Backdrop 1.39 - 1.39.0.51</label>
+      <label>Backdrop 1.39 - 1.39.0.52</label>
       <textcolor>ffffff</textcolor>
       <colordiffuse>40ffffff</colordiffuse>
       <font>font12</font>

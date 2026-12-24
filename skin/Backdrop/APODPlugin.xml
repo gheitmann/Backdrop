@@ -1,0 +1,84 @@
+<window>
+  <!--Backdrop-->
+  <id>3355</id>
+  <defaultcontrol>4</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>3</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>black.png</texture>
+    </control>
+    <control>
+      <description>image</description>
+      <type>image</type>
+      <id>4</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <onup>2</onup>
+      <ondown>2</ondown>
+    </control>
+    <control>
+      <description>title</description>
+      <type>textbox</type>
+      <id>6</id>
+      <posX>0</posX>
+      <posY>24</posY>
+      <width>1920</width>
+      <height>96</height>
+      <font>font16</font>
+      <textcolor>ffffffff</textcolor>
+      <textalign>center</textalign>
+      <colordiffuse>ffffffff</colordiffuse>
+    </control>
+    <control>
+      <description>info background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>750</posY>
+      <width>1830</width>
+      <height>300</height>
+      <texture>overlay.dim.png</texture>
+      <animation effect="fade" start="0" end="100" time="1000" reversible="true">visiblechange</animation>
+      <visible>control.hasfocus(2)</visible>
+    </control>
+    <control>
+      <description>info</description>
+      <type>textboxscrollup</type>
+      <id>5</id>
+      <posX>75</posX>
+      <posY>780</posY>
+      <width>1770</width>
+      <height>240</height>
+      <font>font14</font>
+      <textcolor>ffffffff</textcolor>
+      <colordiffuse>ffffffff</colordiffuse>
+      <scrollStartDelaySec>10</scrollStartDelaySec>
+      <animation effect="fade" start="0" end="100" time="1000" reversible="true">visiblechange</animation>
+      <visible>control.hasfocus(2)</visible>
+    </control>
+    <control>
+      <description>Show Text</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>1660</posX>
+      <posY>24</posY>
+      <width>220</width>
+      <height>52</height>
+      <label>Show Text</label>
+      <font>font14BC</font>
+      <textureFocus>button.focus.png</textureFocus>
+      <textureNoFocus>hiddenmenu_button_no_fo.png</textureNoFocus>
+      <textcolor>ffffffff</textcolor>
+      <textcolorNoFocus>ffcccccc</textcolorNoFocus>
+    </control>
+  </controls>
+</window>

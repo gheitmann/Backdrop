@@ -1,6 +1,13 @@
 {
   "reference": "Backdrop v1.0.1 tester-provided original package",
-  "scope": "All root XML files whose filenames contain settings (case insensitive), including aliases, shared definitions and plugin settings.",
+  "scope": "All root XML files whose filenames contain settings (case insensitive), including aliases, shared definitions and plugin settings, except plugin-shipped layouts listed in plugin_layouts.",
+  "plugin_layouts": [
+    "Trakt.Settings.AccountAuth.xml",
+    "Trakt.Settings.General.xml",
+    "Trakt.Settings.Plugins.xml",
+    "Trakt.Settings.xml",
+    "Trakt.SkinSettings.xml"
+  ],
   "files": [
     {
       "file": "common.facade.settings.extensions.xml",
