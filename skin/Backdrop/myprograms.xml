@@ -93,14 +93,14 @@
         <layout>StackLayout(2,Horizontal)</layout>
         <control>
           <description>View-As</description>
-          <type>button</type>
+          <type>menubutton</type>
           <id>2</id>
           <label>100</label>
           <font>font12</font>
           <height>15</height>
           <textYOff>0</textYOff>
-          <onleft>3</onleft>
-          <onright>4</onright>
+          <onleft>4</onleft>
+          <onright>5</onright>
           <onup>17</onup>
           <ondown>50</ondown>
           <textureFocus>-</textureFocus>
@@ -108,14 +108,14 @@
         </control>
         <control>
           <description>Switch View</description>
-          <type>button</type>
-          <id>4</id>
+          <type>menubutton</type>
+          <id>5</id>
           <label>457</label>
           <font>font12</font>
           <height>15</height>
           <textYOff>0</textYOff>
           <onleft>2</onleft>
-          <onright>3</onright>
+          <onright>4</onright>
           <onup>17</onup>
           <ondown>50</ondown>
           <textureFocus>-</textureFocus>
@@ -124,12 +124,12 @@
         <control>
           <description>Refresh</description>
           <type>button</type>
-          <id>3</id>
+          <id>4</id>
           <label>184</label>
           <font>font12</font>
           <height>15</height>
           <textYOff>0</textYOff>
-          <onleft>4</onleft>
+          <onleft>5</onleft>
           <onright>2</onright>
           <onup>17</onup>
           <ondown>50</ondown>
@@ -151,6 +151,16 @@
       <texture>clock_menu_bg.png</texture>
       <visible>Control.IsVisible(50)</visible>
     </control>
+  <control>
+    <description>compat stub sort</description>
+    <type>sortbutton</type>
+    <id>3</id>
+    <posX>0</posX>
+    <posY>0</posY>
+    <width>1</width>
+    <height>1</height>
+    <visible>no</visible>
+  </control>
   </controls>
   <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
   <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
