@@ -2,7 +2,7 @@
 
 Experimental port of cul8er's **Backdrop 1.0.1** skin to **MediaPortal 1.39**.
 
-Current release: **1.39.0.52**. See the [English release notes](docs/RELEASE-1.39.0.52.md) and
+Current release: **1.39.0.53**. See the [English release notes](docs/RELEASE-1.39.0.53.md) and
 [validation evidence](docs/VALIDATION.md).
 
 The owner reports no Defender detections in recent versions. The historical
@@ -11,7 +11,7 @@ this is not a certification of every antivirus product.
 
 ## Install
 
-Download `Backdrop-MP139-1.39.0.52.mpe1` from [Releases](https://github.com/gheitmann/Backdrop/releases), close MediaPortal and open the file with the MediaPortal Extension Installer. Back up any existing Backdrop installation first.
+Download `Backdrop-MP139-1.39.0.53.mpe1` from [Releases](https://github.com/gheitmann/Backdrop/releases), close MediaPortal and open the file with the MediaPortal Extension Installer. Back up any existing Backdrop installation first.
 
 The MPE1 installs the Backdrop skin files and the bundled AnyCPU menu editor; initialization and client-folder discovery run in the native installer. See [installer instructions](docs/INSTALLER-UI.md) for the optional single-file setup used by earlier releases.
 
@@ -70,7 +70,7 @@ python tools/package.py
 
 Review the rebuilt DLL and assembly version before refreshing the payload hashes. The refresh records an intentional payload change; it is not a compatibility test. To package the unchanged checked-in reference DLL, skip the editor build and hash refresh.
 
-`python tools/package.py` writes the versioned MPE1 for the current package version (1.39.0.52) to `dist/`. Packaging can also use the checked-in reference DLL. GitHub Actions validates the payload and builds an installer artifact; it does not run the MediaPortal GUI or compile the editor against MediaPortal binaries.
+`python tools/package.py` writes the versioned MPE1 for the current package version (1.39.0.53) to `dist/`. Packaging can also use the checked-in reference DLL. GitHub Actions validates the payload and builds an installer artifact; it does not run the MediaPortal GUI or compile the editor against MediaPortal binaries.
 
 ## Credits
 
