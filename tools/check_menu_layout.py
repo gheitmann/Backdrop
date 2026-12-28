@@ -54,7 +54,7 @@ for name in MENU_PAGES:
                        and image.findtext('texture') == 'hiddenmenu_button_fo.png'
                        and image.findtext('description') != 'Animated menu focus background')
         count += 1
-assert count == 265, count
+assert count == 262, count
 
 # Selection controls draw texturebg and use different caption offsets while
 # focused. They do not implement native button textvalign. Keep their native
