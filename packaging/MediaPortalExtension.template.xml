@@ -2502,6 +2502,14 @@
               <ZipFileName>Installer{CopyFile}\{bd08801a-ee44-4aca-a93f-2df801455658}-MySkinInfo.xml</ZipFileName>
               <DestinationFilename>%Skin%\Backdrop\MySkinInfo.xml</DestinationFilename>
             </FileItem>
+
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>skin/Backdrop/SkinInfo.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3f2c8a1e-0e5b-4f7c-9d2b-9f1a6c7e8d01}-SkinInfo.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Backdrop\SkinInfo.xml</DestinationFilename>
+            </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
@@ -22514,6 +22522,14 @@
         <LocalFileName>skin/Backdrop/MySkinInfo.xml</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{bd08801a-ee44-4aca-a93f-2df801455658}-MySkinInfo.xml</ZipFileName>
         <DestinationFilename>%Skin%\Backdrop\MySkinInfo.xml</DestinationFilename>
+      </FileItem>
+
+<FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>skin/Backdrop/SkinInfo.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3f2c8a1e-0e5b-4f7c-9d2b-9f1a6c7e8d01}-SkinInfo.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Backdrop\SkinInfo.xml</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
