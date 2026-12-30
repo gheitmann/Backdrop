@@ -375,7 +375,7 @@
   </control>
 	
   
-  <import>common.overlay.xml</import>
+  <import>common.overlays.xml</import>
 	
 	<control>
     <description>Playback Indicator</description>
