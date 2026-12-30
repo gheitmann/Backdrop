@@ -396,7 +396,7 @@
 
           <background>-</background>
 
-          <thumbs flipY="true" diffuse="Thumb_Mask_test.png" mask="video_filmstrip_mask.png"></thumbs>
+          <thumbs flipY="true" diffuse="Thumb_Mask_test.png" mask="filmstrip_mask.png"></thumbs>
 
           <showFrame>yes</showFrame>
 
@@ -624,7 +624,7 @@
 
           <scrollbarYOff>375</scrollbarYOff>
 
-          <cards flipY="true" diffuse="Thumb_Mask_test.png" mask="video_filmstrip_mask.png"></cards>
+          <cards flipY="true" diffuse="Thumb_Mask_test.png" mask="filmstrip_mask.png"></cards>
 
         </control>
 

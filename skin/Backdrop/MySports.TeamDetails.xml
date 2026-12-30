@@ -136,7 +136,7 @@
 
       <height>699</height>
 
-      <texture mask="Picturethumbmask.png">black.png</texture>
+      <texture mask="picturethumbmask.png">black.png</texture>
 
       <colordiffuse>60ffffff</colordiffuse>
 
