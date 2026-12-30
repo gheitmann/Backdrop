@@ -150,3 +150,7 @@ behaviour is claimed here.
 - **1.39.0.62** - Removed the always-visible black overlay rectangle from
   `myextensions2settings.xml` and `mp139.myextensions2settings.xml`
   ([release notes](docs/RELEASE-1.39.0.62.md)).
+- **1.39.0.63** - Removed the remaining `MP139\overlay_left.png` image control from the
+  Extensions settings layouts; the menu editor generates the shipped
+  `common.basichome.latest.xml` rotate centre and slide animation
+  ([release notes](docs/RELEASE-1.39.0.63.md)).

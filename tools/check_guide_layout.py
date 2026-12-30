@@ -135,7 +135,10 @@ def check():
     for c, block in zip(captions, blocks):
         for field in ('posX', 'posY', 'width', 'height'):
             require(f'<{field}>{c.findtext(field)}</{field}>' in block, 'Latest caption generator geometry differs')
-        require('center=\\"' + c.findtext('posX') + ',970\\"' in block, 'Latest caption generator pivot differs')
+        expected_center = {'1600': '1600,900', '1650': '1650,970'}.get(c.findtext('posX'), c.findtext('posX') + ',970')
+        require('center=\\"' + expected_center + '\\"' in block, 'Latest caption generator pivot differs')
+        if c.findtext('posX') == '1600':
+            require('effect=\\"slide\\"' in source.split('center=\\"1600,900\\"')[1][:400], 'Latest caption slide animation missing from generator')
     for name in ('mymusicgenres.xml', 'mymusicsongs.xml'):
         radio = next(c for c in ET.parse(SKIN / name).getroot().findall('.//control') if c.findtext('id') == '18')
         require(radio.findtext('type') == 'checkbutton' and radio.findtext('hyperlink') == '30'

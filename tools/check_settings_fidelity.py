@@ -23,7 +23,7 @@ for record in audit['files']:
         for node in control:
             value = node.text or ''
             if value.startswith('MP139\\'):
-                assert control.findtext('visible') == 'no' or value in ('MP139\\Blu-ray_regions.png', 'MP139\\overlay_left.png'), (record['file'], value)
+                assert control.findtext('visible') == 'no' or value in ('MP139\\Blu-ray_regions.png'), (record['file'], value)
             if control.findtext('visible') != 'no' and node.tag.lower() in ('texture', 'texturefocus', 'texturenofocus', 'textureup', 'texturedown',
                                     'textureupfocus', 'texturedownfocus', 'texturebg',
                                     'alttexturefocus', 'alttexturenofocus') and value and not value.startswith(('#', '-')):

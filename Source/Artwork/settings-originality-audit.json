@@ -82,13 +82,7 @@
       "original_window_id": null,
       "changed": true,
       "native_bindings_preserved": true,
-      "remaining_foreign_resources": [
-        {
-          "tag": "texture",
-          "resource": "MP139\\overlay_left.png",
-          "visibility": "visible"
-        }
-      ],
+      "remaining_foreign_resources": [],
       "binding_signature": "289380c1d307bd05be265c6acedf747a2251ad0c586e94cf75415adcb39d320c",
       "basis": "No namesake historical file; current native functionality restyled with Backdrop assets"
     },
@@ -656,13 +650,7 @@
       "original_window_id": null,
       "changed": true,
       "native_bindings_preserved": true,
-      "remaining_foreign_resources": [
-        {
-          "tag": "texture",
-          "resource": "MP139\\overlay_left.png",
-          "visibility": "visible"
-        }
-      ],
+      "remaining_foreign_resources": [],
       "binding_signature": "289380c1d307bd05be265c6acedf747a2251ad0c586e94cf75415adcb39d320c",
       "basis": "No namesake historical file; current native functionality restyled with Backdrop assets"
     },

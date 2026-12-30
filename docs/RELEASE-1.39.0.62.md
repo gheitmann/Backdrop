@@ -6,7 +6,7 @@
   no longer carry the always-visible 480x300 `black_transp_overlay2.png` image control
   (posX 39, posY 117) in the action group. The rectangle stayed on screen behind the
   Extensions settings navigation. Reported by High_Five, who supplied the corrected layout.
-  The `MP139\overlay_left.png` gradient and all other controls are unchanged.
+  The `MP139\overlay_left.png` reference and all other controls are unchanged.
 - `Backdrop.version.xml` reads 1.39.0.62.
 
 ## Validation
