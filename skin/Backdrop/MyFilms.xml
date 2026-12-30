@@ -296,7 +296,7 @@
     <!-- Ratings -->
     <control>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>247</posY>
       <width>453</width>
@@ -317,7 +317,7 @@
     <control>
       <description>DB Rating</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1370</posX>
       <posY>240</posY>
       <width>300</width>
@@ -330,7 +330,7 @@
     <control>
       <description>User Rating Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1395</posX>
       <posY>280</posY>
       <label>#myfilms.user.rating.label:</label>
@@ -342,7 +342,7 @@
     <control>
       <description>User Rating</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1410</posX>
       <posY>312</posY>
       <width>300</width>
@@ -356,7 +356,7 @@
     <control>
       <description>Year txt</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>280</posY>
       <label>201</label>
@@ -368,7 +368,7 @@
     <control>
       <type>label</type>
       <description>year</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>310</posY>
       <width>450</width>
@@ -404,7 +404,7 @@
     <control>
       <type>label</type>
       <description>User Item 1 Label - preset to Category/Genre</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>349</posY>
       <label>#myfilms.user.item1.label:</label>
@@ -415,7 +415,7 @@
     <control>
       <type>fadelabel</type>
       <description>User Item 1 value - preset to Category/Genre</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>382</posY>
       <width>450</width>
@@ -427,7 +427,7 @@
     <control>
       <type>label</type>
       <description>User Item 2 Label - preset to Country</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>417</posY>
       <label>#myfilms.user.item2.label:</label>
@@ -438,7 +438,7 @@
     <control>
       <type>fadelabel</type>
       <description>User Item 2 Value - preset to Country</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>448</posY>
       <width>450</width>
@@ -450,7 +450,7 @@
     <control>
       <type>fadelabel</type>
       <description>User Item 3 Label - preset to Director</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>483</posY>
       <width>195</width>
@@ -462,7 +462,7 @@
     <control>
       <type>fadelabel</type>
       <description>User Item 3 Value - preset to Director</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>514</posY>
       <width>450</width>
@@ -474,7 +474,7 @@
     <control>
       <type>fadelabel</type>
       <description>User Item 4 Label - preset to Certification</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>549</posY>
       <width>195</width>
@@ -486,7 +486,7 @@
     <control>
       <type>fadelabel</type>
       <description>User Item 4 Value - preset to Certification</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>580</posY>
       <width>450</width>
@@ -498,7 +498,7 @@
     <control>
       <type>fadelabel</type>
       <description>User Item 5 Label - preset to Languages</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>615</posY>
       <width>195</width>
@@ -510,7 +510,7 @@
     <control>
       <type>fadelabel</type>
       <description>User Item 5 Value - preset to Languages</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>646</posY>
       <width>450</width>
@@ -522,7 +522,7 @@
     <control>
       <description>Separator Line</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>690</posY>
       <width>750</width>
@@ -548,7 +548,7 @@
     <control>
       <description>Separator Line</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>870</posY>
       <width>750</width>
@@ -605,7 +605,7 @@
     <control>
       <type>image</type>
       <description>UnWatched Icon</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1487</posX>
       <posY>240</posY>
       <width>36</width>
@@ -618,7 +618,7 @@
     <control>
       <type>image</type>
       <description>Watched Icon</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1487</posX>
       <posY>240</posY>
       <width>36</width>
@@ -630,7 +630,7 @@
     <control>
       <type>label</type>
       <description>User Watched Count</description>
-      <id>1</id>
+      <id>0</id>
       <posX>975</posX>
       <posY>300</posY>
       <width>60</width>
@@ -648,7 +648,7 @@
     <control>
       <type>fadelabel</type>
       <description>Related Movie Title</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>435</posY>
       <align>left</align>
@@ -724,7 +724,7 @@
     <control>
       <description>Movie available Info Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1785</posX>
       <posY>244</posY>
       <width>120</width>
@@ -737,7 +737,7 @@
     <control>
       <description>Movie unavailable Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1740</posX>
       <posY>244</posY>
       <width>34</width>
@@ -751,7 +751,7 @@
     <control>
       <description>Movie available Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1740</posX>
       <posY>244</posY>
       <width>34</width>
@@ -794,7 +794,7 @@
     <control>
       <description>Trailer available Info Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1680</posX>
       <posY>244</posY>
       <width>135</width>
@@ -807,7 +807,7 @@
     <control>
       <description>Trailer unavailable Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1695</posX>
       <posY>244</posY>
       <width>34</width>
@@ -821,7 +821,7 @@
     <control>
       <description>Trailer available Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1695</posX>
       <posY>244</posY>
       <width>34</width>

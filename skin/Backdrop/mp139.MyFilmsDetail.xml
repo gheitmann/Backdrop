@@ -76,7 +76,7 @@
     <control>
       <description>Film Title</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>142</posY>
       <width>1920</width>
@@ -351,7 +351,7 @@
     <control>
       <type>image</type>
       <description>UnWatched Icon</description>
-      <id>1</id>
+      <id>0</id>
       <posX>987</posX>
       <posY>262</posY>
       <width>36</width>
@@ -364,7 +364,7 @@
     <control>
       <type>image</type>
       <description>Watched Icon</description>
-      <id>1</id>
+      <id>0</id>
       <posX>987</posX>
       <posY>262</posY>
       <width>36</width>
@@ -376,7 +376,7 @@
     <control>
       <type>label</type>
       <description>User Watched Count</description>
-      <id>1</id>
+      <id>0</id>
       <posX>975</posX>
       <posY>300</posY>
       <width>60</width>
@@ -393,7 +393,7 @@
     <control>
       <type>imagelist</type>
       <description>Rating Stars</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>247</posY>
       <width>453</width>
@@ -413,7 +413,7 @@
     <control>
       <description>Rating Value</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>240</posY>
       <width>300</width>
@@ -426,7 +426,7 @@
     <control>
       <description>User Rating</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1455</posX>
       <posY>244</posY>
       <width>300</width>
@@ -440,7 +440,7 @@
     <control>
       <description>Secondary Title</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>271</posY>
       <width>750</width>
@@ -453,7 +453,7 @@
     <control>
       <description>Watched Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>309</posY>
       <label>#myfilms.user.watcheddate.label:</label>
@@ -465,7 +465,7 @@
     <control>
       <description>Watched Date</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1335</posX>
       <posY>309</posY>
       <label>#(iif(neq(#myfilms.user.watcheddate.value,''),'#myfilms.user.watcheddate.value ',''))</label>
@@ -477,7 +477,7 @@
     <!-- <control>
       <description>Watched Count Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1040</posX>
       <posY>206</posY>
       <label>#myfilms.user.watchedcount.label:</label>
@@ -489,7 +489,7 @@
     <control>
       <description>Watched Count</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1130</posX>
       <posY>206</posY>
       <label>#(iif(neq(#myfilms.user.watchedcount.value,'0'),'#myfilms.user.watchedcount.value(#myfilms.user.watchedcountglobal.value)',''))</label>
@@ -501,7 +501,7 @@
     <control>
       <description>Details User Item 1 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>348</posY>
       <label>#myfilms.user.detailsitem1.label:</label>
@@ -513,7 +513,7 @@
     <control>
       <description>Details User Item 1 Value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1335</posX>
       <posY>346</posY>
       <label>#myfilms.user.detailsitem1.value</label>
@@ -525,7 +525,7 @@
     <control>
       <description>Details User Item 2 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>387</posY>
       <label>#myfilms.user.detailsitem2.label:</label>
@@ -537,7 +537,7 @@
     <control>
       <description>Details User Item 2 Value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1335</posX>
       <posY>385</posY>
       <label>#myfilms.user.detailsitem2.value</label>
@@ -549,7 +549,7 @@
     <control>
       <description>Details User Item 3 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>426</posY>
       <label>#myfilms.user.detailsitem3.label:</label>
@@ -561,7 +561,7 @@
     <control>
       <description>Details User Item 3 Value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1335</posX>
       <posY>424</posY>
       <label>#myfilms.user.detailsitem3.value</label>
@@ -573,7 +573,7 @@
     <control>
       <description>Details User Item 4 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>465</posY>
       <label>#myfilms.user.detailsitem4.label:</label>
@@ -585,7 +585,7 @@
     <control>
       <description>Details User Item 4 Value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1335</posX>
       <posY>462</posY>
       <label>#myfilms.user.detailsitem4.value</label>
@@ -597,7 +597,7 @@
     <control>
       <description>Details User Item 5 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>504</posY>
       <label>#myfilms.user.detailsitem5.label:</label>
@@ -609,7 +609,7 @@
     <control>
       <description>Details User Item 5 Value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1335</posX>
       <posY>502</posY>
       <label>#myfilms.user.detailsitem5.value</label>
@@ -621,7 +621,7 @@
     <control>
       <description>Details User Item 6 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>543</posY>
       <label>#myfilms.user.detailsitem6.label:</label>
@@ -633,7 +633,7 @@
     <control>
       <description>Details User Item 6 Value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1335</posX>
       <posY>541</posY>
       <label>#myfilms.user.detailsitem6.value</label>
@@ -645,7 +645,7 @@
     <control>
       <description>Actors Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>615</posY>
       <label>#myfilms.db.actors.label:</label>
@@ -672,7 +672,7 @@
     <control>
       <description>Separator Line</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>690</posY>
       <width>750</width>
@@ -684,7 +684,7 @@
     <control>
       <description>Description (Overview)</description>
       <type>textboxscrollup</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>705</posY>
       <width>780</width>
@@ -698,7 +698,7 @@
     <control>
       <description>Separator Line</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>870</posY>
       <width>750</width>
@@ -711,7 +711,7 @@
     <control>
       <description>Plot/Description Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>309</posY>
       <label>#myfilms.db.description.label:</label>
@@ -723,7 +723,7 @@
     <control>
       <description>Plot/Description Value</description>
       <type>textboxscrollup</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>352</posY>
       <width>795</width>
@@ -738,7 +738,7 @@
     <control>
       <description>Comments Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>309</posY>
       <label>#myfilms.db.comments.label:</label>
@@ -750,7 +750,7 @@
     <control>
       <description>Comments Value</description>
       <type>textboxscrollup</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>352</posY>
       <width>795</width>
@@ -765,7 +765,7 @@
     <control>
       <description>Actors Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>309</posY>
       <label>#myfilms.db.actors.label:</label>
@@ -777,7 +777,7 @@
     <control>
       <description>Actors value (actor images available)</description>
       <type>textboxscrollup</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>352</posY>
       <width>795</width>
@@ -790,7 +790,7 @@
     <control>
       <description>Actors value (no actor images available)</description>
       <type>textboxscrollup</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>352</posY>
       <width>795</width>
@@ -803,7 +803,7 @@
     <control>
       <description>Actors 1 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1020</posX>
       <posY>892</posY>
       <width>210</width>
@@ -842,7 +842,7 @@
     <control>
       <description>Actors 2 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1245</posX>
       <posY>892</posY>
       <width>210</width>
@@ -881,7 +881,7 @@
     <control>
       <description>Actors 3 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1470</posX>
       <posY>892</posY>
       <width>210</width>
@@ -920,7 +920,7 @@
     <control>
       <description>Actors 4 Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1695</posX>
       <posY>892</posY>
       <width>210</width>
@@ -959,7 +959,7 @@
     <!-- Technical Details Virtual View -->
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>309</posY>
       <label>#myfilms.db.videoformat.label:</label>
@@ -970,7 +970,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>307</posY>
       <label>#myfilms.db.videoformat.value</label>
@@ -981,7 +981,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>348</posY>
       <label>#myfilms.db.videobitrate.label:</label>
@@ -992,7 +992,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>346</posY>
       <label>#myfilms.db.videobitrate.value kbit/sec.</label>
@@ -1003,7 +1003,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>387</posY>
       <label>#myfilms.db.resolution.label:</label>
@@ -1014,7 +1014,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>385</posY>
       <label>#myfilms.db.resolution.value</label>
@@ -1025,7 +1025,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>426</posY>
       <label>#myfilms.db.aspectratio.label:</label>
@@ -1037,7 +1037,7 @@
     <control>
       <description>Calculated aspect ratio for AMC3</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>424</posY>
       <label>#myfilms.db.aspectratio.value</label>
@@ -1049,7 +1049,7 @@
     <control>
       <description>Calculated aspect ratio for AMC3</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>423</posY>
       <label>#myfilms.db.calc.aspectratio.value</label>
@@ -1060,7 +1060,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>463</posY>
       <label>174</label>
@@ -1072,7 +1072,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>462</posY>
       <textcolor>lightgray</textcolor>
@@ -1083,7 +1083,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>499</posY>
       <label>#myfilms.db.calc.imageformat.label:</label>
@@ -1094,7 +1094,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>498</posY>
       <label>#myfilms.db.calc.imageformat.value</label>
@@ -1105,7 +1105,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>538</posY>
       <label>#myfilms.db.audioformat.label:</label>
@@ -1116,7 +1116,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>537</posY>
       <label>#myfilms.db.audioformat.value</label>
@@ -1127,7 +1127,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>577</posY>
       <label>#myfilms.db.audiobitrate.label:</label>
@@ -1138,7 +1138,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>576</posY>
       <label>#myfilms.db.audiobitrate.value kbit/sec.</label>
@@ -1149,7 +1149,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>616</posY>
       <label>#myfilms.db.date.label:</label>
@@ -1160,7 +1160,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>615</posY>
       <label>#myfilms.db.date.value</label>
@@ -1171,7 +1171,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>654</posY>
       <label>#myfilms.db.borrower.label:</label>
@@ -1182,7 +1182,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>652</posY>
       <label>#myfilms.db.borrower.value</label>
@@ -1193,7 +1193,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>693</posY>
       <label>#myfilms.db.mediatype.label:</label>
@@ -1204,7 +1204,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>691</posY>
       <label>#myfilms.db.mediatype.value</label>
@@ -1215,7 +1215,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>732</posY>
       <label>#myfilms.db.size.label:</label>
@@ -1226,7 +1226,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>730</posY>
       <label>#myfilms.db.size.value MB</label>
@@ -1237,7 +1237,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1575</posX>
       <posY>732</posY>
       <label>#myfilms.db.disks.label:</label>
@@ -1248,7 +1248,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1800</posX>
       <posY>730</posY>
       <label>#myfilms.db.disks.value</label>
@@ -1259,7 +1259,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>771</posY>
       <label>#myfilms.db.url.label:</label>
@@ -1270,7 +1270,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>769</posY>
       <width>510</width>
@@ -1281,7 +1281,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>810</posY>
       <label>#myfilms.user.source.label#(iif(neq(#myfilms.db.disks.value,''),' (#myfilms.db.disks.value)','')):</label>
@@ -1292,7 +1292,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>808</posY>
       <label>#myfilms.user.source.filename</label>
@@ -1303,7 +1303,7 @@
     </control>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>846</posY>
       <label>#myfilms.user.sourcetrailer.label#(iif(neq(#myfilms.user.sourcetrailer.count,''),' (#myfilms.user.sourcetrailer.count)','')):</label>
@@ -1314,7 +1314,7 @@
     </control>
     <control>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1380</posX>
       <posY>844</posY>
       <label>#myfilms.user.sourcetrailer.shortname</label>
@@ -1462,7 +1462,7 @@
     <control>
       <description>Movie available Info Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1785</posX>
       <posY>244</posY>
       <width>120</width>
@@ -1475,7 +1475,7 @@
     <control>
       <description>Movie unavailable Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1740</posX>
       <posY>244</posY>
       <width>34</width>
@@ -1489,7 +1489,7 @@
     <control>
       <description>Movie available Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1740</posX>
       <posY>244</posY>
       <width>34</width>
@@ -1532,7 +1532,7 @@
     <control>
       <description>Trailer available Info Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1680</posX>
       <posY>244</posY>
       <width>135</width>
@@ -1545,7 +1545,7 @@
     <control>
       <description>Trailer unavailable Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1695</posX>
       <posY>244</posY>
       <width>34</width>
@@ -1559,7 +1559,7 @@
     <control>
       <description>Trailer available Icon</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1695</posX>
       <posY>244</posY>
       <width>34</width>
@@ -1614,7 +1614,7 @@
     <control>
       <type>label</type>
       <description>Title (Full Fanart View)</description>
-      <id>1</id>
+      <id>0</id>
       <posX>45</posX>
       <posY>982</posY>
       <width>1830</width>
@@ -1627,7 +1627,7 @@
     <control>
       <type>image</type>
       <description>UnWatched Icon (Full Fanart View)</description>
-      <id>1</id>
+      <id>0</id>
       <posX>810</posX>
       <posY>1008</posY>
       <width>21</width>
@@ -1639,7 +1639,7 @@
     <control>
       <type>image</type>
       <description>Watched Icon (Full Fanart View)</description>
-      <id>1</id>
+      <id>0</id>
       <posX>810</posX>
       <posY>1008</posY>
       <width>21</width>
@@ -1652,7 +1652,7 @@
     <control>
       <description>Rating stars (Full Fanart View)</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>870</posX>
       <posY>1011</posY>
       <height>60</height>
@@ -1673,7 +1673,7 @@
     <control>
       <description>Rating Value (Full Fanart View)</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1095</posX>
       <posY>1005</posY>
       <label>(#myfilms.db.rating.value#(iif(neq(#myfilms.user.rating.value,''),' | #myfilms.user.rating.value','')))</label>
@@ -1685,7 +1685,7 @@
     <control>
       <type>fadelabel</type>
       <description>Genre (Full Fanart View)</description>
-      <id>1</id>
+      <id>0</id>
       <posX>1875</posX>
       <posY>1027</posY>
       <width>1125</width>
@@ -1698,7 +1698,7 @@
     <control>
       <type>label</type>
       <description>Year and Runtime (Full Fanart)</description>
-      <id>1</id>
+      <id>0</id>
       <posX>45</posX>
       <posY>1054</posY>
       <width>1830</width>
@@ -1711,7 +1711,7 @@
     <control>
       <type>label</type>
       <description>Group Name (Full Fanart View)</description>
-      <id>1</id>
+      <id>0</id>
       <posX>45</posX>
       <posY>1054</posY>
       <width>1830</width>

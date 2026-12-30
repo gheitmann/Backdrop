@@ -1744,7 +1744,7 @@
 
       <control>
 
-        <id>50</id>
+        <id>0</id>
 
         <description>composite control consisting of a list control and a thumbnail panel</description>
 
