@@ -1,7 +1,7 @@
 # Changelog since the 1.39.0.34 import
 
 This list covers every change made after the pristine import of the upstream
-1.39.0.34 tree (`68bccc7`), including the released versions 1.39.0.36 to 1.39.0.39
+1.39.0.34 tree (`68bccc7`), including the released versions 1.39.0.36 to 1.39.0.62
 and the repository tooling added alongside them.
 
 ## 1.39.0.36
@@ -96,3 +96,57 @@ Installer correctness release with the same plugin page content.
 - The external LatestMediaHandler plugin still loads skin resources off the GUI
   thread; those log entries are not caused by Backdrop.
 - No complete x86 installation run is claimed.
+
+## 1.39.0.40 to 1.39.0.62
+
+Concise release index for the versions after 1.39.0.39. Each entry points to the
+existing release notes or README section with the full details; no additional
+behaviour is claimed here.
+
+- **1.39.0.40** - Splash, InfoService `browsetheweb.xml`, Latest Movies, Wikipedia
+  and music-genre fixes ([release notes](docs/RELEASE-1.39.0.40.md)).
+- **1.39.0.41** - Tester Extensions detail layout and reference-baseline cleanup
+  ([release notes](docs/RELEASE-1.39.0.41.md)).
+- **1.39.0.42** - Same skin payload as 1.39.0.41 plus a separate patched Wikipedia
+  plugin asset ([release notes](docs/RELEASE-1.39.0.42.md)).
+- **1.39.0.43** - tester WorldWeather redesign, procedural starfield and clock
+  property updates ([release notes](docs/RELEASE-1.39.0.43.md)).
+- **1.39.0.44** - Video dialog `checkbutton` conversion, actor list controls and
+  Wikipedia plugin revision 2 ([release notes](docs/RELEASE-1.39.0.44.md)).
+- **1.39.0.45** - Single-column actor/movie lists, progress bar and
+  `DialogSelect.xml` row height fixes ([release notes](docs/RELEASE-1.39.0.45.md)).
+- **1.39.0.46** - Scrollable Wikipedia image descriptions and Wikipedia plugin
+  revision 4 ([release notes](docs/RELEASE-1.39.0.46.md)).
+- **1.39.0.47** - High_Five full-page video/actor layouts and deactivated legacy
+  ShowTimes pages ([release notes](docs/RELEASE-1.39.0.47.md)).
+- **1.39.0.48** - Re-enabled ShowTimes layout for the new 1.39 plugin
+  ([release notes](docs/RELEASE-1.39.0.48.md)).
+- **1.39.0.49** - High_Five Extensions info/settings pages and malformed-value
+  repairs ([release notes](docs/RELEASE-1.39.0.49.md)).
+- **1.39.0.50** - Added `BH extensions_gradient.png` and regenerated the MPE1
+  file index ([release notes](docs/RELEASE-1.39.0.50.md)).
+- **1.39.0.51** - Home and My Plugins menus converted to facade/listcontrol
+  ([release notes](docs/RELEASE-1.39.0.51.md)).
+- **1.39.0.52** - Absorbed 432 plugin-owned Backdrop layout/media files and
+  compatibility stub controls ([release notes](docs/RELEASE-1.39.0.52.md)).
+- **1.39.0.53** - Added the MySports `Views` button (control 18)
+  ([release notes](docs/RELEASE-1.39.0.53.md)).
+- **1.39.0.54** - Adapted `myprograms.xml` to the MyPrograms 1.39 contract
+  ([release notes](docs/RELEASE-1.39.0.54.md)).
+- **1.39.0.55** - Added MPEIPlugin compatibility stubs to `myextensions2.xml`
+  ([release notes](docs/RELEASE-1.39.0.55.md)).
+- **1.39.0.56** - Reworked ShowTimes layout; P4 sweep on x64 and x86
+  ([README.md](README.md#showtimes-layout-139056)).
+- **1.39.0.57** - Replaced MyFilms layout; P4 sweep on x64 and x86
+  ([README.md](README.md#myfilms-layout-139057)).
+- **1.39.0.58** - Replaced WorldPlaces layout; P4 sweep on x64 and x86
+  ([README.md](README.md#worldplaces-layout-139058)).
+- **1.39.0.59** - MyFilms detail/rating layout compatibility sweep
+  ([README.md](README.md#myfilms-detail-layout-compatibility-139059)).
+- **1.39.0.60** - Wider MailTip footer buttons to prevent clipped captions
+  ([README.md](README.md#mailtip-footer-buttons-139060)).
+- **1.39.0.61** - Added `SkinInfo.xml` (window 7982) and scoped x64/x86 retest
+  ([README.md](README.md#mediaportal-139-review-baseline-fixes-139061)).
+- **1.39.0.62** - Removed the always-visible black overlay rectangle from
+  `myextensions2settings.xml` and `mp139.myextensions2settings.xml`
+  ([release notes](docs/RELEASE-1.39.0.62.md)).

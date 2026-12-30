@@ -19979,8 +19979,8 @@
       <Build>0</Build>
       <Revision>62</Revision>
     </Version>
-    <ExtensionDescription>Experimental Backdrop 1.0.1 port for MediaPortal 1.39. Includes an AnyCPU menu editor. Tested on x64; full x86 runtime testing remains pending. Requires compatible external Fanart Handler and Latest Media Handler plugins. See README.md and docs/VALIDATION.md.</ExtensionDescription>
-    <VersionDescription>Removes the always-visible black overlay rectangle from the Extensions settings layout (myextensions2settings.xml).</VersionDescription>
+    <ExtensionDescription>Backdrop 1.39 skin for MediaPortal 1.39, adapted from cul8er's Backdrop 1.0.1 with updated layouts, textures and native 1.39 bindings; includes an AnyCPU menu editor. Scoped x64/x86 retests are documented in README.md and docs/VALIDATION.md; no complete x86 installation run is claimed. Requires compatible external plugins such as Fanart Handler and Latest Media Handler; no third-party plugin installers or modified core binaries are bundled.</ExtensionDescription>
+    <VersionDescription>1.39.0.62: removed the always-visible black overlay rectangle from the Extensions settings layouts myextensions2settings.xml and mp139.myextensions2settings.xml; see docs/RELEASE-1.39.0.62.md.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>
     </OnlineLocation>
