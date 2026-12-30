@@ -19966,7 +19966,7 @@
     </Items>
   </Dependencies>
   <GeneralInfo>
-    <Name>Backdrop MP 1.39 AnyCPU 1.39.0.55</Name>
+    <Name>Backdrop MP 1.39 AnyCPU 1.39.0.62</Name>
     <Id>7aec8315-531b-49b4-ac24-d6b285d039d0</Id>
     <Author>cul8er; local MP 1.39 AnyCPU adaptation</Author>
     <HomePage>https://github.com/gheitmann/Backdrop</HomePage>
@@ -19977,14 +19977,14 @@
       <Major>1</Major>
       <Minor>39</Minor>
       <Build>0</Build>
-      <Revision>55</Revision>
+      <Revision>62</Revision>
     </Version>
     <ExtensionDescription>Experimental Backdrop 1.0.1 port for MediaPortal 1.39. Includes an AnyCPU menu editor. Tested on x64; full x86 runtime testing remains pending. Requires compatible external Fanart Handler and Latest Media Handler plugins. See README.md and docs/VALIDATION.md.</ExtensionDescription>
-    <VersionDescription>Adds the MPEIPlugin compatibility stub controls (9 Check for Updates, 10 Show Only Stable, 11 Show Only Compatible) to myextensions2.xml. Adapts the MyPrograms layout to the 1.39 plugin contract.</VersionDescription>
+    <VersionDescription>Removes the always-visible black overlay rectangle from the Extensions settings layout (myextensions2settings.xml).</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>
     </OnlineLocation>
-    <ReleaseDate>2026-12-25T00:00:00</ReleaseDate>
+    <ReleaseDate>2026-12-30T00:00:00</ReleaseDate>
     <Tags>skin,fanart,hd</Tags>
     <Location>
     </Location>

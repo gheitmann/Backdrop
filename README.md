@@ -2,7 +2,7 @@
 
 Experimental port of cul8er's **Backdrop 1.0.1** skin to **MediaPortal 1.39**.
 
-Current release: **1.39.0.55**. See the [English release notes](docs/RELEASE-1.39.0.55.md) and
+Current release: **1.39.0.62**. See the [English release notes](docs/RELEASE-1.39.0.62.md) and
 [validation evidence](docs/VALIDATION.md).
 
 The owner reports no Defender detections in recent versions. The historical
@@ -11,7 +11,7 @@ this is not a certification of every antivirus product.
 
 ## Install
 
-Download `Backdrop-MP139-1.39.0.55.mpe1` from [Releases](https://github.com/gheitmann/Backdrop/releases), close MediaPortal and open the file with the MediaPortal Extension Installer. Back up any existing Backdrop installation first.
+Download `Backdrop-MP139-1.39.0.62.mpe1` from [Releases](https://github.com/gheitmann/Backdrop/releases), close MediaPortal and open the file with the MediaPortal Extension Installer. Back up any existing Backdrop installation first.
 
 The MPE1 installs the Backdrop skin files and the bundled AnyCPU menu editor; initialization and client-folder discovery run in the native installer. See [installer instructions](docs/INSTALLER-UI.md) for the optional single-file setup used by earlier releases.
 
@@ -70,7 +70,7 @@ python tools/package.py
 
 Review the rebuilt DLL and assembly version before refreshing the payload hashes. The refresh records an intentional payload change; it is not a compatibility test. To package the unchanged checked-in reference DLL, skip the editor build and hash refresh.
 
-`python tools/package.py` writes the versioned MPE1 for the current package version (1.39.0.55) to `dist/`. Packaging can also use the checked-in reference DLL. GitHub Actions validates the payload and builds an installer artifact; it does not run the MediaPortal GUI or compile the editor against MediaPortal binaries.
+`python tools/package.py` writes the versioned MPE1 for the current package version (1.39.0.62) to `dist/`. Packaging can also use the checked-in reference DLL. GitHub Actions validates the payload and builds an installer artifact; it does not run the MediaPortal GUI or compile the editor against MediaPortal binaries.
 
 ## Credits
 
@@ -113,3 +113,10 @@ MediaPortal 1.39 skin layout fix.
 * Add `SkinInfo.xml` (window 7982, MediaPortal.Plugins.mySkinInfo.GUISkinInfo) with the contract controls 0, 1, 2 and 3 (skin info page with Back control). The skin previously had no layout for window 7982, so the plugin window fell back to the missing-skin-file screen.
 * Package 1.39.0.61 rebuilt with the added payload member; all other bytes unchanged.
 * Retested in both portable MediaPortal 1.39 clients (x64/x86); the SkinInfo window opens with the skin info page and Escape returns to Basic Home.
+
+## Extensions settings overlay (1.39.0.62)
+
+The Extensions settings window (803) no longer draws the always-visible 480x300 `black_transp_overlay2.png` rectangle at 39,117 inside the action group. The rectangle stayed on screen behind the Extensions navigation; High_Five reported it and supplied the corrected layout.
+
+* `skin/Backdrop/myextensions2settings.xml` and `skin/Backdrop/mp139.myextensions2settings.xml` lose the opaque image control; the `MP139\overlay_left.png` gradient and all other controls are unchanged.
+* Package 1.39.0.62 rebuilt with the replaced layout members; all other bytes unchanged.
