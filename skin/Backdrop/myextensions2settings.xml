@@ -84,15 +84,7 @@
      <animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
      <animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
 	
-      <control>
-        <type>image</type>
-        <posX>39</posX>
-        <posY>117</posY>
-        <width>480</width>
-        <height>300</height>
-        <texture>black_transp_overlay2.png</texture>    
-        <colorDiffuse>ffffffff</colorDiffuse>
-      </control>
+      
       <control>
         <description>group element</description>
         <type>group</type>
