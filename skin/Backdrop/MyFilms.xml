@@ -541,7 +541,7 @@
       <height>150</height>
       <textcolor>lightgray</textcolor>
       <font>mp139.font10</font>
-      <lineSpacing>.9</lineSpacing>
+      <lineSpacing>0.9</lineSpacing>
       <label>#(iif(neq(#myfilms.db.tagline.value,''),'#myfilms.db.tagline.value ',''))#myfilms.db.description.value</label>
       <visible>!control.isvisible(38)+[facadeview.list|facadeview.album]</visible>
     </control>
@@ -902,7 +902,7 @@
     <control>
       <description>compat stub 2003</description>
       <type>image</type>
-      <id>2003</id>
+      <id>0</id>
       <posX>-10</posX>
       <posY>-10</posY>
       <width>1</width>
@@ -912,7 +912,7 @@
     <control>
       <description>compat stub 2012</description>
       <type>image</type>
-      <id>2012</id>
+      <id>0</id>
       <posX>-10</posX>
       <posY>-10</posY>
       <width>1</width>

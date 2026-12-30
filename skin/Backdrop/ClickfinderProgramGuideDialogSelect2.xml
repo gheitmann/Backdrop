@@ -48,7 +48,7 @@
       <posY>180</posY>
       <width>768</width>
       <label>924</label>
-      <font>mediastream12tc</font>
+      <font>font12</font>
       <textcolor>White</textcolor>
       <align>center</align>
     </control>
@@ -60,7 +60,7 @@
       <posY>232</posY>
       <width>768</width>
       <label>181</label>
-      <font>mediastream11c</font>
+      <font>font11</font>
       <align>center</align>
       <textcolor>FF025984</textcolor>
     </control>
@@ -95,7 +95,7 @@
       <IconYOff>6</IconYOff>
       <textXOff>3</textXOff>
       <textYOff>3</textYOff>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffffffff</textcolor>
       <textXOff2>750</textXOff2>
       <textYOff2>75</textYOff2>

@@ -14,7 +14,7 @@
         <width>700</width>
         <label>#Trakt.Activity.Description</label>
         <textcolor>FF00b7ff</textcolor>
-        <font>TitanLight16</font>
+        <font>font16</font>
       </control>
       <control>
         <type>facadeview</type>
@@ -69,7 +69,7 @@
         <posY>489</posY>
         <width>700</width>
         <textcolor>FF00b7ff</textcolor>
-        <font>TitanLight16</font>
+        <font>font16</font>
         <label>#Trakt.Translation.TrendingShowsAndMovies.Label</label>
       </control>
 

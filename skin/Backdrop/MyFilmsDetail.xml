@@ -665,7 +665,7 @@
       <textcolor>lightgray</textcolor>
       <label>#myfilms.db.actors.value</label>
       <font>mp139.font11</font>
-      <lineSpacing>.9</lineSpacing>
+      <lineSpacing>0.9</lineSpacing>
       <seperator>. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .</seperator>
       <visible>!Control.HasFocus(10001)+!Control.HasFocus(10002)+!Control.HasFocus(10003)+!Control.HasFocus(10004)+!control.hasfocus(10099)+!control.hasfocus(10100)</visible>
     </control>
@@ -692,7 +692,7 @@
       <textcolor>lightgray</textcolor>
       <label>#(iif(neq(#myfilms.db.tagline.value,''),'#myfilms.db.tagline.value ',''))#myfilms.db.description.value</label>
       <font>mp139.font11</font>
-      <lineSpacing>.9</lineSpacing>
+      <lineSpacing>0.9</lineSpacing>
       <visible>!Control.HasFocus(10001)+!Control.HasFocus(10002)+!Control.HasFocus(10003)+!Control.HasFocus(10004)+!control.hasfocus(10099)+!control.hasfocus(10100)</visible>
     </control>
     <control>
@@ -731,7 +731,7 @@
       <textcolor>lightgray</textcolor>
       <label>#(iif(neq(#myfilms.db.tagline.value,''),'#myfilms.db.tagline.value ',''))#myfilms.db.description.value</label>
       <font>mp139.font11</font>
-      <lineSpacing>.9</lineSpacing>
+      <lineSpacing>0.9</lineSpacing>
       <visible>Control.HasFocus(10001)</visible>
     </control>
     <!--  Comments Virtual View -->
@@ -758,7 +758,7 @@
       <textcolor>lightgray</textcolor>
       <label>#myfilms.db.comments.value</label>
       <font>mp139.font11</font>
-      <lineSpacing>.9</lineSpacing>
+      <lineSpacing>0.9</lineSpacing>
       <visible>Control.HasFocus(10002)</visible>
     </control>
     <!-- Actors/Persons Virttual View -->
@@ -1592,7 +1592,7 @@
       <posY>244</posY>
       <width>34</width>
       <height>34</height>
-      <texture>MyFilms\led_unknown.png</texture>
+      
       <keepaspectratio>yes</keepaspectratio>
       <centered>yes</centered>
       <colordiffuse>ffffffff</colordiffuse>
@@ -1724,7 +1724,7 @@
     <control>
       <type>image</type>
       <description>thumb Logos ID 2001 (Full Fanart View)</description>
-      <id>2001</id>
+      <id>0</id>
       <posX>30</posX>
       <posY>1020</posY>
       <width>1125</width>
@@ -1893,7 +1893,7 @@
   <control>
     <description>compatibility stub: ImgID2012</description>
     <type>image</type>
-    <id>2012</id>
+    <id>0</id>
     <posX>-10</posX>
     <posY>-10</posY>
     <width>1</width>

@@ -9,7 +9,7 @@
 		<posY>440</posY>
 		<width>64</width>
 		<height>199</height>
-		<texture>hiddenmenu_tab.png</texture>
+		texturehiddenmenu_tab.pnghiddenmenu_tab.png
 		<visible>[Control.HasFocus(310) |Control.HasFocus(311) | Control.HasFocus(312)] + !string.contains(#Titan.HiddenMenu, false)</visible>
 		<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
 		<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
@@ -31,7 +31,7 @@
 			<id>0</id>
 			<width>1920</width>
 			<height>1080</height>
-			<texture>semi_trans_back_hidden_menu.png</texture>
+			texturesemi_trans_back_hidden_menu.pngsemi_trans_back_hidden_menu.png
 			<visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
 			<animation effect="fade" time="450">visible</animation>
 			<animation effect="fade" time="400">hidden</animation>
@@ -59,7 +59,7 @@
 			<posX>116</posX>
 			<width>369</width>
 			<height>1</height>
-			<texture>hiddenmenu_separator.png</texture>
+			texturehiddenmenu_separator.pnghiddenmenu_separator.png
 			<visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
     		<animation effect="fade" time="0">WindowClose</animation>
     		<animation effect="slide" start="-150,0" time="100">visible</animation>
@@ -73,7 +73,7 @@
 			<posX>116</posX>
 			<width>376</width>
 			<height>1</height>
-			<texture>hiddenmenu_separator.png</texture>
+			texturehiddenmenu_separator.pnghiddenmenu_separator.png
 			<visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
     		<animation effect="fade" time="0">WindowClose</animation>
     		<animation effect="slide" start="-150,0" time="100">visible</animation>
@@ -87,7 +87,7 @@
 			<posX>116</posX>
 			<posY>100</posY>
 			<label>924</label>
-			<font>fontB16</font>
+			<font>font16</font>
 			<textcolor>393939</textcolor>
 			<visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
     	<animation effect="fade" time="0">WindowClose</animation>
@@ -102,7 +102,7 @@
 			<posX>116</posX>
 			<posY>316</posY>
 			<label>100004</label>
-			<font>fontB12</font>
+			<font>font12</font>
 			<textcolor>393939</textcolor>
  			<visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
     	<animation effect="fade" time="0">WindowClose</animation>
@@ -117,7 +117,7 @@
 			<posX>116</posX>
 			<posY>525</posY>
 			<label>1065</label>
-			<font>fontB12</font>
+			<font>font12</font>
 			<textcolor>393939</textcolor>
  			<visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
     	<animation effect="fade" time="0">WindowClose</animation>

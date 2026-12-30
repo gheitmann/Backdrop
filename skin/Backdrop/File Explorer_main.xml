@@ -117,7 +117,7 @@
       <posX>84</posX>
       <posY>780</posY>
       <label>Test</label>
-      <font>font9</font>
+      <font>mp139.font9</font>
       <align>left</align>
       <textcolor>fff5deb3</textcolor>
     </control>
@@ -128,7 +128,7 @@
       <posX>982</posX>
       <posY>780</posY>
       <label>Test</label>
-      <font>font9</font>
+      <font>mp139.font9</font>
       <align>left</align>
       <textcolor>fff5deb3</textcolor>
     </control>

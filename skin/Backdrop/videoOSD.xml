@@ -750,7 +750,7 @@
       <posY>74</posY>
       <width>428</width>
       <height>750</height>
-      <texture>osd_dialog.png</texture>
+      textureosd_dialog.pngosd_dialog.png
       <visible>no</visible>
       <animation effect="fade" time="400" reversible="true">visible</animation>
       <animation effect="fade" time="300" delay="200" reversible="true">hidden</animation>

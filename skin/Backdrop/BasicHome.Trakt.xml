@@ -18,7 +18,7 @@
         <posY>309</posY>
         <width>1907</width>
         <height>329</height>
-        <texture>BasicHomeLatestBG.png</texture>
+        
       </control>
       <control>
         <description>Trending Movies label</description>
@@ -28,7 +28,7 @@
         <posY>389</posY>
         <width>590</width>
         <label>#Trakt.Translation.TrendingMovies.Label</label>
-        <font>TitanLight20</font>
+        <font>font20</font>
         <textcolor>FFFFFFFF</textcolor>
       </control>
       <control>
@@ -39,7 +39,7 @@
         <posY>389</posY>
         <width>590</width>
         <label>#Trakt.Translation.TrendingShows.Label</label>
-        <font>TitanLight20</font>
+        <font>font20</font>
         <textcolor>FFFFFFFF</textcolor>
       </control>
       <control>

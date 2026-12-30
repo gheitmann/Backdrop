@@ -60,7 +60,7 @@
       <posY>34</posY>
       <width>68</width>
       <height>60</height>
-      <texture>icon_movies.png</texture>
+      textureicon_movies.pngicon_movies.png
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -71,7 +71,7 @@
 			<posY>145</posY>
 			<width>1903</width>
 			<height>897</height>
-      <texture>panel_movingpictures_importer.png</texture>
+      
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -221,7 +221,7 @@
       <align>left</align>
   	  <posX>145</posX>
       <posY>100</posY>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control-->
 		
 	  <control>
@@ -231,7 +231,7 @@
 			<posY>528</posY>
 			<width>30</width>
 			<height>149</height>
-      <texture>myfilms_details_next.png</texture>
+      
 			<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)|string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)</visible>
     </control>
 		
@@ -242,7 +242,7 @@
 			<posY>528</posY>
 			<width>30</width>
 			<height>149</height>
-      <texture>myfilms_details_prev.png</texture>
+      
 			<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)|string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)</visible>
     </control>
 		
@@ -255,7 +255,7 @@
       <posY>94</posY>
       <align>left</align>
       <textcolor>FFFFFFFF</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
 			<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)</visible>
 			<animation effect="fade" time="100">Hidden</animation>
 			<animation effect="fade" delay="100" time="100">Visible</animation>
@@ -271,7 +271,7 @@
       <posY>94</posY>
       <align>left</align>
       <textcolor>FFFFFFFF</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
 			<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)</visible>
 			<animation effect="fade" time="100">Hidden</animation>
 			<animation effect="fade" delay="100" time="100">Visible</animation>
@@ -287,7 +287,7 @@
       <posY>94</posY>
       <align>left</align>
       <textcolor>FFFFFFFF</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
 			<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)</visible>
 			<animation effect="fade" time="100">Hidden</animation>
 			<animation effect="fade" delay="100" time="100">Visible</animation>
@@ -307,7 +307,7 @@
       <id>0</id>
 			<posX>816</posX>
 			<posY>251</posY>
-      <texture>movingpictures_done.png</texture>
+      texturemovingpictures_done.pngmovingpictures_done.png
     </control>
 	  <control>
       <description>processing label</description>
@@ -317,7 +317,7 @@
 			<posY>256</posY>
       <label>#MovingPictures.Importer.Done.Count</label>
       <align>left</align>
-      <font>TitanLight12</font>
+      <font>font12</font>
 			<textcolor>FF00b7ff</textcolor>
     </control>
   	  <control>
@@ -325,7 +325,7 @@
       <id>0</id>
 			<posX>918</posX>
 			<posY>251</posY>
-      <texture>movingpictures_needinput.png</texture>
+      texturemovingpictures_needinput.pngmovingpictures_needinput.png
     </control>
     <control>
       <description>needs attention label</description>
@@ -335,7 +335,7 @@
 			<posY>256</posY>
       <label>#MovingPictures.Importer.NeedInput.Count</label>
       <align>left</align>
-			<font>TitanLight12</font>
+			<font>font12</font>
 			<textcolor>FF00b7ff</textcolor>
      </control>
   	 <control>
@@ -343,7 +343,7 @@
       <id>0</id>
 			<posX>1016</posX>
 			<posY>252</posY>
-      <texture>movingpictures_processing.png</texture>
+      texturemovingpictures_processing.pngmovingpictures_processing.png
     </control>
     <control>
       <description>completed label</description>
@@ -353,7 +353,7 @@
 			<posY>256</posY>
       <label>#MovingPictures.Importer.Processing.Count</label>
       <align>left</align>
-      <font>TitanLight12</font>
+      <font>font12</font>
 			<textcolor>FF00b7ff</textcolor>
     </control>
 	</control>
@@ -365,7 +365,7 @@
 	  <posX>96</posX>
     <posY>998</posY>
     <align>left</align>
-    <font>TitanLight12</font>
+    <font>font12</font>
     <textcolor>000000</textcolor>
 	  <visible>!string.equals(#MovingPictures.Importer.Status,)</visible>
 	  <animation effect="fade" time="100">Hidden</animation>

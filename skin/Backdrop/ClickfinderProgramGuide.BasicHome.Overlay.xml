@@ -76,7 +76,7 @@
         <posY>117</posY>
         <width>420</width>
         <label>#ClickfinderPG.Movie1.Title</label>
-        <font>mediastream10tc</font>
+        <font>font10</font>
         <textcolor>White</textcolor>
       </control>
       <control>
@@ -87,7 +87,7 @@
         <posY>171</posY>
         <width>420</width>
         <label>#ClickfinderPG.Movie1.Genre</label>
-        <font>mediastream10</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -100,7 +100,7 @@
         <width>382</width>
         <scrollStartDelaySec>30</scrollStartDelaySec>
         <label>#ClickfinderPG.Movie1.Channel - #ClickfinderPG.Movie1.Time</label>
-        <font>mediastream10</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
     </control>
@@ -179,7 +179,7 @@
         <posY>260</posY>
         <width>420</width>
         <label>#ClickfinderPG.Movie2.Title</label>
-        <font>mediastream10tc</font>
+        <font>font10</font>
         <textcolor>White</textcolor>
       </control>
       <control>
@@ -190,7 +190,7 @@
         <posY>314</posY>
         <width>420</width>
         <label>#ClickfinderPG.Movie2.Genre</label>
-        <font>mediastream10</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -203,7 +203,7 @@
         <width>382</width>
         <scrollStartDelaySec>30</scrollStartDelaySec>
         <label>#ClickfinderPG.Movie2.Channel - #ClickfinderPG.Movie2.Time</label>
-        <font>mediastream10c</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
     </control>
@@ -282,7 +282,7 @@
         <posY>402</posY>
         <width>420</width>
         <label>#ClickfinderPG.Movie3.Title</label>
-        <font>mediastream10tc</font>
+        <font>font10</font>
         <textcolor>White</textcolor>
       </control>
       <control>
@@ -293,7 +293,7 @@
         <posY>456</posY>
         <width>420</width>
         <label>#ClickfinderPG.Movie3.Genre</label>
-        <font>mediastream10</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -306,7 +306,7 @@
         <width>382</width>
         <scrollStartDelaySec>30</scrollStartDelaySec>
         <label>#ClickfinderPG.Movie3.Channel - #ClickfinderPG.Movie3.Time</label>
-        <font>mediastream10c</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
     </control>
@@ -385,7 +385,7 @@
         <posY>544</posY>
         <width>420</width>
         <label>#ClickfinderPG.Movie4.Title</label>
-        <font>mediastream10tc</font>
+        <font>font10</font>
         <textcolor>White</textcolor>
       </control>
       <control>
@@ -396,7 +396,7 @@
         <posY>602</posY>
         <width>420</width>
         <label>#ClickfinderPG.Movie4.Genre</label>
-        <font>mediastream10</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -409,7 +409,7 @@
         <width>382</width>
         <scrollStartDelaySec>30</scrollStartDelaySec>
         <label>#ClickfinderPG.Movie4.Channel - #ClickfinderPG.Movie4.Time</label>
-        <font>mediastream10c</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
     </control>
@@ -460,7 +460,7 @@
         <posY>117</posY>
         <width>480</width>
         <label>#ClickfinderPG.Series1.Title</label>
-        <font>mediastream10tc</font>
+        <font>font10</font>
         <textcolor>White</textcolor>
       </control>
       <control>
@@ -490,7 +490,7 @@
         <posY>174</posY>
         <width>480</width>
         <label>#ClickfinderPG.Series1.CountNewEpisodes</label>
-        <font>mediastream10</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -502,7 +502,7 @@
         <width>480</width>
         <align>right</align>
         <label>#ClickfinderPG.Series1.Time</label>
-        <font>mediastream10c</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -582,7 +582,7 @@
         <posY>260</posY>
         <width>480</width>
         <label>#ClickfinderPG.Series2.Title</label>
-        <font>mediastream10tc</font>
+        <font>font10</font>
         <textcolor>White</textcolor>
       </control>
       <control>
@@ -612,7 +612,7 @@
         <posY>316</posY>
         <width>480</width>
         <label>#ClickfinderPG.Series2.CountNewEpisodes</label>
-        <font>mediastream10</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -624,7 +624,7 @@
         <width>480</width>
         <align>right</align>
         <label>#ClickfinderPG.Series2.Time</label>
-        <font>mediastream10c</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -704,7 +704,7 @@
         <posY>402</posY>
         <width>480</width>
         <label>#ClickfinderPG.Series3.Title</label>
-        <font>mediastream10tc</font>
+        <font>font10</font>
         <textcolor>White</textcolor>
       </control>
       <control>
@@ -734,7 +734,7 @@
         <posY>459</posY>
         <width>480</width>
         <label>#ClickfinderPG.Series3.CountNewEpisodes</label>
-        <font>mediastream10</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -746,7 +746,7 @@
         <width>480</width>
         <align>right</align>
         <label>#ClickfinderPG.Series3.Time</label>
-        <font>mediastream10c</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -826,7 +826,7 @@
         <posY>544</posY>
         <width>480</width>
         <label>#ClickfinderPG.Series4.Title</label>
-        <font>mediastream10tc</font>
+        <font>font10</font>
         <textcolor>White</textcolor>
       </control>
       <control>
@@ -856,7 +856,7 @@
         <posY>602</posY>
         <width>480</width>
         <label>#ClickfinderPG.Series4.CountNewEpisodes</label>
-        <font>mediastream10</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>
@@ -868,7 +868,7 @@
         <width>480</width>
         <align>right</align>
         <label>#ClickfinderPG.Series4.Time</label>
-        <font>mediastream10c</font>
+        <font>font10</font>
         <textcolor>ff909090</textcolor>
       </control>
       <control>

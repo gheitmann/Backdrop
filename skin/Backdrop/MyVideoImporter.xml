@@ -29,7 +29,7 @@
       <posY>39</posY>
       <width>60</width>
       <height>56</height>
-      <texture>icon_movies.png</texture>
+      textureicon_movies.pngicon_movies.png
       <visible>control.isvisible(50)</visible>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -41,7 +41,7 @@
       <posX>144</posX>
       <posY>38</posY>
       <width>855</width>
-      <font>TitanLight22</font>
+      <font>font22</font>
       <textcolor>ffffff</textcolor>
       <label>#header.label</label>
       <align>left</align>

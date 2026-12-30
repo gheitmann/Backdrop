@@ -152,7 +152,7 @@
 
       <height>56</height>
 
-      <texture>icon_music.png</texture>
+      
 
       <visible>control.isvisible(50)</visible>
 
@@ -168,7 +168,7 @@
 
       <description>mvCentral Title Text</description>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>144</posX>
 
@@ -176,7 +176,7 @@
 
       <width>855</width>
 
-      <font>TitanLight22</font>  
+      <font>font22</font>  
 
       <textcolor>ffffff</textcolor>
 
@@ -194,7 +194,7 @@
 
       <description>mvCentral Hierarchy</description>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>144</posX>
 
@@ -202,7 +202,7 @@
 
       <align>left</align>
 
-      <font>TitanLight12</font> 
+      <font>font12</font> 
 
       <width>600</width>
 
@@ -224,7 +224,7 @@
 
       <type>image</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>10</posX>
 
@@ -234,7 +234,7 @@
 
       <height>790</height>
 
-      <texture>panel_thumbs_noinfo.png</texture>
+      texturepanel_thumbs.pngpanel_thumbs_noinfo.png
 
       <visible>[facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50)</visible>
 
@@ -250,7 +250,7 @@
 
       <type>image</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>0</posX>
 
@@ -260,7 +260,7 @@
 
       <height>675</height>
 
-      <texture>filmstrip_overlay_recordings.png</texture>
+      
 
       <visible>[facadeview.filmstrip|facadeview.coverflow] + Control.IsVisible(50)</visible>
 
@@ -298,7 +298,7 @@
 
       <type>image</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>70</posX>
 
@@ -308,7 +308,7 @@
 
       <height>2</height>
 
-      <texture>hiddenmenu_separator.png</texture>
+      texturehiddenmenu_separator.pnghiddenmenu_separator.png
 
       <visible>facadeview.playlist</visible>
 
@@ -320,7 +320,7 @@
 
     <control>
 
-      <id>1</id>
+      <id>0</id>
 
       <type>image</type>
 
@@ -334,7 +334,7 @@
 
       <colordiffuse>f0ffffff</colordiffuse>
 
-      <texture>panel_now_playing_info.png</texture>
+      textureMyFilms_fanart info_panel.pngpanel_now_playing_info.png
 
       <visible>facadeview.filmstrip</visible>
 
@@ -358,7 +358,7 @@
 
       <posY>1000</posY>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <align>left</align>
 
@@ -500,7 +500,7 @@
 
       <type>fadelabel</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>390</posX>
 
@@ -508,7 +508,7 @@
 
       <width>925</width>
 
-      <font>fontB14</font>
+      <font>font14</font>
 
       <label>#selectedartist</label>
 
@@ -526,7 +526,7 @@
 
       <type>fadelabel</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>390</posX>
 
@@ -558,7 +558,7 @@
 
       <type>fadelabel</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>390</posX>
 
@@ -566,7 +566,7 @@
 
       <width>925</width>
 
-      <font>fontB14</font>
+      <font>font14</font>
 
       <label>#selectedartist</label>
 
@@ -584,7 +584,7 @@
 
       <type>fadelabel</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>390</posX>
 
@@ -616,7 +616,7 @@
 
       <type>fadelabel</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>390</posX>
 
@@ -624,7 +624,7 @@
 
       <width>925</width>
 
-      <font>fontB14</font>
+      <font>font14</font>
 
       <label>#selectedartist</label>
 
@@ -642,7 +642,7 @@
 
       <type>fadelabel</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>390</posX>
 
@@ -1054,7 +1054,7 @@
 
         <height>1080</height>
 
-        <texture>semi_trans_back_hidden_menu.png</texture>
+        texturesemi_trans_back_hidden_menu.pngsemi_trans_back_hidden_menu.png
 
         <visible>!Control.HasFocus(50)</visible>
 
@@ -1096,7 +1096,7 @@
 
         <type>image</type>
 
-        <id>1</id>
+        <id>0</id>
 
         <posY>235</posY>
 
@@ -1106,7 +1106,7 @@
 
         <height>1</height>
 
-        <texture>hiddenmenu_separator.png</texture>
+        texturehiddenmenu_separator.pnghiddenmenu_separator.png
 
         <visible>!Control.HasFocus(50)</visible>
 
@@ -1124,7 +1124,7 @@
 
         <type>image</type>
 
-        <id>1</id>
+        <id>0</id>
 
         <posY>775</posY>
 
@@ -1134,7 +1134,7 @@
 
         <height>1</height>
 
-        <texture>hiddenmenu_separator.png</texture>
+        texturehiddenmenu_separator.pnghiddenmenu_separator.png
 
         <visible>!Control.HasFocus(50)</visible>
 
@@ -1154,7 +1154,7 @@
 
         <type>label</type>
 
-        <id>1</id>
+        <id>0</id>
 
         <posX>116</posX>
 
@@ -1162,7 +1162,7 @@
 
         <label>924</label>
 
-        <font>fontB16</font>
+        <font>font16</font>
 
         <textcolor>393939</textcolor>
 
@@ -1184,7 +1184,7 @@
 
         <type>label</type>
 
-        <id>1</id>
+        <id>0</id>
 
         <posX>116</posX>
 
@@ -1192,7 +1192,7 @@
 
         <label>136</label>
 
-        <font>fontB12</font>
+        <font>font12</font>
 
         <textcolor>393939</textcolor>
 
@@ -1214,7 +1214,7 @@
 
         <type>label</type>
 
-        <id>1</id>
+        <id>0</id>
 
         <posX>116</posX>
 
@@ -1222,7 +1222,7 @@
 
         <label>1065</label>
 
-        <font>fontB12</font>
+        <font>font12</font>
 
         <textcolor>393939</textcolor>
 

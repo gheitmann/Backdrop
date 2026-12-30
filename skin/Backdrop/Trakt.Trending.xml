@@ -21,7 +21,7 @@
       <posY>94</posY>
       <align>left</align>
       <textcolor>FFFFFFFF</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -33,7 +33,7 @@
       <width>500</width>
       <label>#Trakt.Translation.Trending.Label</label>
       <textcolor>00b7ff</textcolor>
-      <font>TitanLight20</font>
+      <font>font20</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
