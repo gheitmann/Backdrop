@@ -1,5 +1,13 @@
 # Backdrop
 
+## Original project
+
+- Original repository: https://code.google.com/archive/p/backdrop/
+- Original author(s): cul8er
+- Licence: Original authors retain their rights; no new licence is claimed for upstream code, fonts or artwork (see NOTICE.md).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Experimental port of cul8er's **Backdrop 1.0.1** skin to **MediaPortal 1.39**.
 
 Current release: **1.39.0.63**. See the [English release notes](docs/RELEASE-1.39.0.63.md) and
